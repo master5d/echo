@@ -1,0 +1,43 @@
+# Dependencies and builds
+node_modules
+dist
+dist-ssr
+target/
+result
+*.tsbuildinfo
+
+# bun.lock is the only committed lockfile
+package-lock.json
+pnpm-lock.yaml
+
+# Logs and test output
+logs
+*.log
+playwright-report/
+test-results/
+blob-report/
+recording_*
+
+# Editors and OS
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.sln
+*.sw?
+
+# Models are downloaded by the app; the VAD model and one vocabulary are part of the source
+src-tauri/resources/models/*
+!src-tauri/resources/models/silero_vad_v4.onnx
+!src-tauri/resources/models/gigaam_vocab.txt
+.fetch-models/
+
+# Secrets and local settings
+.env*
+!.env.example
+*.local
+*.local.*
+.direnv
+.envrc
+src-tauri/.tauri-signing/

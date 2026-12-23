@@ -1,0 +1,1192 @@
+{
+  "tray": {
+    "settings": "Ustawienia...",
+    "checkUpdates": "Sprawdź aktualizacje...",
+    "copyLastTranscript": "Kopiuj ostatnią transkrypcję",
+    "unloadModel": "Zwolnij model",
+    "model": "Model",
+    "quit": "Zamknij",
+    "cancel": "Anuluj"
+  },
+  "sidebar": {
+    "general": "Ogólne",
+    "models": "Modele",
+    "advanced": "Zaawansowane",
+    "postProcessing": "Postproces",
+    "history": "Historia",
+    "debug": "Debugowanie",
+    "about": "O programie",
+    "coach": "Coach",
+    "transcribe": "Transcribe File",
+    "assistant": "Assistant",
+    "tts": "Voice",
+    "tutor": "Tutor",
+    "dictionTraining": "Diction & Clarity",
+    "menVoice": "Men's Voice",
+    "womenVoice": "Women's Voice",
+    "voiceTraining": "Voice Training",
+    "onlineTraining": "Online Speaking",
+    "oratoryTraining": "Public Speaking",
+    "speechImprov": "Improvise",
+    "toastTraining": "Toast Art",
+    "readingTraining": "Artistic Reading",
+    "rhetoricTraining": "Kids Rhetoric",
+    "cameraTraining": "On Camera",
+    "handpan": "Handpan",
+    "karaoke": "Karaoke",
+    "audio": "Audio",
+    "practice": "Daily Practice",
+    "linguaTutor": "Lingua Tutor",
+    "prompter": "Prompter"
+  },
+  "onboarding": {
+    "subtitle": "Skonfiguruj dyktowanie głosowe w kilku szybkich krokach.",
+    "recommended": "Polecane",
+    "download": "Pobierz",
+    "downloading": "Pobieranie...",
+    "customModelDescription": "Nieoficjalnie wspierane",
+    "downloadFailed": "Pobieranie nie powiodło się. Spróbuj ponownie.",
+    "modelCard": {
+      "accuracy": "dokładność",
+      "speed": "szybkość"
+    },
+    "models": {
+      "small": {
+        "name": "Whisper Small",
+        "description": "Szybki i dość dokładny."
+      },
+      "medium": {
+        "name": "Whisper Medium",
+        "description": "Dobra dokładność, średnia szybkość"
+      },
+      "turbo": {
+        "name": "Whisper Turbo",
+        "description": "Zrównoważona dokładność i szybkość."
+      },
+      "large": {
+        "name": "Whisper Large",
+        "description": "Dobra dokładność, ale wolny."
+      },
+      "parakeet-tdt-0.6b-v2": {
+        "name": "Parakeet V2",
+        "description": "Tylko angielski. Najlepszy model dla osób mówiących po angielsku."
+      },
+      "parakeet-tdt-0.6b-v3": {
+        "name": "Parakeet V3",
+        "description": "Szybki i dokładny"
+      },
+      "moonshine-base": {
+        "name": "Moonshine Base",
+        "description": "Bardzo szybki, tylko angielski. Dobrze radzi sobie z akcentami."
+      },
+      "moonshine-tiny-streaming-en": {
+        "name": "Moonshine V2 Tiny",
+        "description": "Ultraszybki, tylko angielski"
+      },
+      "moonshine-small-streaming-en": {
+        "name": "Moonshine V2 Small",
+        "description": "Szybki, tylko angielski. Dobra równowaga między szybkością a dokładnością."
+      },
+      "moonshine-medium-streaming-en": {
+        "name": "Moonshine V2 Medium",
+        "description": "Tylko angielski. Wysoka jakość."
+      },
+      "breeze-asr": {
+        "name": "Breeze ASR",
+        "description": "Zoptymalizowany dla tajwańskiego mandaryńskiego. Obsługa przełączania języków."
+      },
+      "sense-voice-int8": {
+        "name": "SenseVoice",
+        "description": "Bardzo szybki. Chiński, angielski, japoński, koreański, kantoński."
+      },
+      "gigaam-v3-e2e-ctc": {
+        "name": "GigaAM v3",
+        "description": "Rozpoznawanie mowy rosyjskiej. Szybkie i dokładne."
+      },
+      "canary-180m-flash": {
+        "name": "Canary 180M Flash",
+        "description": "Bardzo szybki. Angielski, niemiecki, hiszpański, francuski. Obsługuje tłumaczenie."
+      },
+      "canary-1b-v2": {
+        "name": "Canary 1B v2",
+        "description": "Dokładny wielojęzyczny. 25 języków europejskich. Obsługuje tłumaczenie."
+      },
+      "cohere-int8": {
+        "name": "Cohere",
+        "description": "Duży, wolniejszy, ale bardzo dokładny model wielojęzyczny."
+      }
+    },
+    "errors": {
+      "loadModels": "Nie udało się wczytać dostępnych modeli",
+      "downloadModel": "Nie udało się pobrać modelu: {{error}}"
+    },
+    "permissions": {
+      "title": "Wymagane uprawnienia",
+      "description": "Echo potrzebuje kilku uprawnień, aby działać poprawnie.",
+      "microphone": {
+        "title": "Dostęp do mikrofonu",
+        "description": "Wymagany do słyszenia Twojego głosu w celu transkrypcji."
+      },
+      "accessibility": {
+        "title": "Dostęp do dostępności",
+        "description": "Wymagany do wpisywania transkrybowanego tekstu w Twoich aplikacjach."
+      },
+      "grant": "Przyznaj uprawnienie",
+      "granted": "Przyznano",
+      "waiting": "Oczekiwanie...",
+      "allGranted": "Wszystko gotowe!",
+      "errors": {
+        "checkFailed": "Nie udało się sprawdzić uprawnień. Spróbuj ponownie.",
+        "requestFailed": "Nie udało się poprosić o uprawnienie. Spróbuj ponownie."
+      }
+    },
+    "title": "Witaj w Echo",
+    "next": "Dalej",
+    "back": "Wstecz",
+    "skip": "Pomiń",
+    "finish": "Zakończ",
+    "openSettings": "Otwórz ustawienia",
+    "step": {
+      "language": {
+        "title": "Język dyktowania",
+        "hint": "Wybierz główny język do rozpoznawania mowy i interfejsu."
+      },
+      "model": {
+        "title": "Model transkrypcji",
+        "hint": "Wybierz model ASR zoptymalizowany pod kątem szybkości lub dokładności."
+      },
+      "hotkey": {
+        "title": "Globalny skrót klawiszowy",
+        "hint": "Użyj tego skrótu w dowolnym miejscu, aby rozpocząć dyktowanie."
+      },
+      "tryout": {
+        "title": "Wypróbuj dyktowanie",
+        "hint": "Naciśnij skrót i wypowiedz zdanie testowe."
+      },
+      "enhance": {
+        "title": "Post-processing AI",
+        "hint": "Opcjonalnie skonfiguruj ulepszanie tekstu przez AI."
+      }
+    }
+  },
+  "modelSelector": {
+    "custom": "Własny",
+    "active": "Aktywny",
+    "switching": "Przełączanie...",
+    "noModelsAvailable": "Brak dostępnych modeli",
+    "verifying": "Weryfikacja {{modelName}}...",
+    "verifyingGeneric": "Weryfikacja...",
+    "extracting": "Rozpakowywanie {{modelName}}...",
+    "extractingMultiple": "Rozpakowywanie {{count}} modeli...",
+    "extractingGeneric": "Rozpakowywanie...",
+    "downloading": "Pobieranie {{percentage}}%",
+    "downloadingMultiple": "Pobieranie {{count}} modeli...",
+    "modelReady": "Model gotowy",
+    "loading": "Wczytywanie {{modelName}}...",
+    "loadingGeneric": "Wczytywanie...",
+    "modelError": "Błąd modelu",
+    "modelUnloaded": "Model wyładowany",
+    "noModelDownloadRequired": "Brak modelu – wymagane pobranie",
+    "deleteModel": "Usuń {{modelName}}",
+    "downloadSpeed": "{{speed}} MB/s",
+    "capabilities": {
+      "languageSelection": "Obsługuje wiele języków wejściowych",
+      "multiLanguage": "Wielojęzyczny",
+      "translation": "Może tłumaczyć na angielski",
+      "translate": "Tłumacz na angielski",
+      "singleLanguage": "Obsługuje tylko ten język",
+      "languageOnly": "Tylko {{language}}"
+    },
+    "cancel": "Anuluj",
+    "cancelDownload": "Anuluj pobieranie"
+  },
+  "settings": {
+    "modelSettings": {
+      "title": "Ustawienia {{model}}",
+      "noSettingsNeeded": "Ten model działa automatycznie bez konieczności konfiguracji."
+    },
+    "models": {
+      "title": "Modele transkrypcji",
+      "description": "Wybierz model transkrypcji lub pobierz dodatkowe modele. Różne modele oferują różne poziomy dokładności i szybkości.",
+      "downloaded": "Pobrane",
+      "available": "Dostępne do pobrania",
+      "deleteConfirm": "Czy na pewno chcesz usunąć {{modelName}}? Będziesz musiał pobrać go ponownie, aby go użyć.",
+      "deleteActiveConfirm": "{{modelName}} jest Twoim aktywnym modelem. Usunięcie go zatrzyma transkrypcje, dopóki nie wybierzesz nowego modelu. Czy na pewno chcesz kontynuować?",
+      "deleteTitle": "Usuń model",
+      "filters": {
+        "all": "Wszystkie",
+        "multiLanguage": "Wielojęzyczne",
+        "translation": "Tłumaczenie",
+        "allLanguages": "Wszystkie języki"
+      },
+      "noModelsMatch": "Żadne modele nie pasują do tego filtra.",
+      "yourModels": "Pobrane modele",
+      "availableModels": "Dostępne do pobrania"
+    },
+    "general": {
+      "title": "Ogólne",
+      "shortcut": {
+        "title": "Skróty Echo",
+        "description": "Skonfiguruj skróty klawiaturowe do uruchamiania nagrywania mowy",
+        "loading": "Wczytywanie skrótów...",
+        "none": "Brak skonfigurowanych skrótów",
+        "notFound": "Nie znaleziono skrótu",
+        "pressKeys": "Naciśnij klawisze...",
+        "bindings": {
+          "transcribe": {
+            "name": "Skrót transkrypcji",
+            "description": "Skrót klawiaturowy do nagrywania i transkrypcji głosu."
+          },
+          "cancel": {
+            "name": "Skrót anulowania",
+            "description": "Skrót klawiaturowy do anulowania bieżącego nagrywania."
+          },
+          "transcribe_with_post_process": {
+            "name": "Skrót postprocessingu",
+            "description": "Opcjonalnie: Dedykowany skrót klawiszowy, który zawsze stosuje postprocessing AI do transkrypcji."
+          }
+        },
+        "errors": {
+          "restore": "Nie udało się przywrócić oryginalnego skrótu",
+          "set": "Nie udało się ustawić skrótu: {{error}}",
+          "reset": "Nie udało się zresetować skrótu do wartości domyślnej"
+        }
+      },
+      "language": {
+        "title": "Język",
+        "description": "Wybierz język rozpoznawania mowy. Opcja Auto automatycznie określi język, a wybór konkretnego języka może poprawić dokładność.",
+        "descriptionUnsupported": "Model Parakeet automatycznie wykrywa język. Nie jest potrzebny ręczny wybór.",
+        "searchPlaceholder": "Szukaj języka...",
+        "noResults": "Nie znaleziono języków",
+        "auto": "Auto"
+      },
+      "pushToTalk": {
+        "label": "Push To Talk",
+        "description": "Przytrzymaj, aby nagrywać, puść, aby zatrzymać"
+      }
+    },
+    "sound": {
+      "title": "Dźwięk",
+      "microphone": {
+        "title": "Mikrofon",
+        "description": "Wybierz preferowane urządzenie mikrofonowe",
+        "placeholder": "Wybierz mikrofon...",
+        "loading": "Wczytywanie..."
+      },
+      "audioFeedback": {
+        "label": "Informacja dźwiękowa",
+        "description": "Odtwarzaj dźwięk przy rozpoczęciu i zakończeniu nagrywania"
+      },
+      "outputDevice": {
+        "title": "Urządzenie wyjściowe",
+        "description": "Wybierz preferowane urządzenie audio do odtwarzania dźwięków",
+        "placeholder": "Wybierz urządzenie wyjściowe...",
+        "loading": "Wczytywanie..."
+      },
+      "volume": {
+        "title": "Głośność",
+        "description": "Dostosuj głośność dźwięków informacyjnych"
+      }
+    },
+    "advanced": {
+      "title": "Zaawansowane",
+      "groups": {
+        "app": "Aplikacja",
+        "output": "Wyjście",
+        "transcription": "Transkrypcja",
+        "history": "Historia",
+        "experimental": "Eksperymentalne",
+        "subtitles": "Napisy",
+        "voiceCommands": "Polecenia głosowe",
+        "shell": "Powłoka"
+      },
+      "experimentalToggle": {
+        "label": "Funkcje Eksperymentalne",
+        "description": "Włącz funkcje eksperymentalne, które są jeszcze w fazie rozwoju."
+      },
+      "lazyStreamClose": {
+        "label": "Pozostaw mikrofon otwarty między transkrypcjami",
+        "description": "Utrzymuje strumień mikrofonu otwarty przez 30 sekund po zatrzymaniu nagrywania, zmniejszając opóźnienie przy kolejnych transkrypcjach. Może pogorszyć jakość dźwięku Bluetooth."
+      },
+      "acceleration": {
+        "whisper": {
+          "title": "Akceleracja Whisper",
+          "description": "Akceleracja sprzętowa dla modeli Whisper. Tryb automatyczny używa GPU, jeśli jest dostępny (Metal na macOS, Vulkan na Windows/Linux)."
+        },
+        "ort": {
+          "title": "Akceleracja ONNX",
+          "description": "Akceleracja sprzętowa dla modeli ONNX (Parakeet, Canary, Moonshine itp.). DirectML na Windows jest eksperymentalne. Modele mogą nie transkrybować poprawnie."
+        },
+        "gpuDevice": {
+          "title": "Urządzenie GPU",
+          "description": "Wybierz GPU do inferencji Whisper. Auto wybiera dedykowany GPU.",
+          "auto": "Auto"
+        }
+      },
+      "startHidden": {
+        "label": "Uruchom ukryty",
+        "description": "Uruchom w zasobniku systemowym bez otwierania okna."
+      },
+      "autostart": {
+        "label": "Uruchamiaj przy starcie",
+        "description": "Automatycznie uruchamiaj Echo po zalogowaniu."
+      },
+      "showTrayIcon": {
+        "label": "Pokaż ikonę w zasobniku",
+        "description": "Wyświetlaj ikonę Echo w zasobniku systemowym."
+      },
+      "overlay": {
+        "title": "Pozycja nakładki",
+        "description": "Wyświetlaj wizualną nakładkę podczas nagrywania i transkrypcji. Na Linuxie zalecane 'Brak'.",
+        "options": {
+          "none": "Brak",
+          "bottom": "Dół",
+          "top": "Góra"
+        }
+      },
+      "pasteMethod": {
+        "title": "Metoda wklejania",
+        "description": "Wybierz sposób wstawiania tekstu. Direct: symuluje wpisywanie. None: pomija wklejanie, tylko aktualizuje historię/clipboard.",
+        "options": {
+          "clipboard": "Schowek ({{modifier}}+V)",
+          "clipboardCtrlShiftV": "Schowek (Ctrl+Shift+V)",
+          "clipboardShiftInsert": "Schowek (Shift+Insert)",
+          "direct": "Bezpośrednio",
+          "none": "Brak",
+          "externalScript": "Skrypt zewnętrzny"
+        },
+        "externalScriptPlaceholder": "/sciezka/do/twojego/skryptu.sh"
+      },
+      "typingTool": {
+        "title": "Narzędzie do wpisywania",
+        "description": "Wybierz, którego narzędzia do wpisywania w Linuxie użyć dla metody bezpośredniego wklejania. Auto automatycznie wykryje i użyje najlepszego dostępnego narzędzia dla Twojego systemu.",
+        "options": {
+          "auto": "Auto (Zalecane)"
+        }
+      },
+      "clipboardHandling": {
+        "title": "Obsługa schowka",
+        "description": "Nie modyfikuj schowka zachowuje jego zawartość. Kopiuj do schowka pozostawia wynik transkrypcji w schowku.",
+        "options": {
+          "dontModify": "Nie modyfikuj schowka",
+          "copyToClipboard": "Kopiuj do schowka"
+        }
+      },
+      "autoSubmit": {
+        "title": "Automatyczne wysyłanie",
+        "description": "Automatycznie wysyła wybraną kombinację klawiszy po wstawieniu tekstu. Cmd+Enter dotyczy macOS, natomiast Windows/Linux używają Super+Enter.",
+        "options": {
+          "off": "Wyłączone",
+          "enter": "Enter",
+          "cmdEnter": "Cmd+Enter",
+          "superEnter": "Super+Enter",
+          "ctrlEnter": "Ctrl+Enter"
+        }
+      },
+      "translateToEnglish": {
+        "label": "Tłumacz na angielski",
+        "description": "Automatycznie tłumacz mowę z innych języków na angielski podczas transkrypcji.",
+        "descriptionUnsupported": "Tłumaczenie nie jest obsługiwane przez model {{model}}."
+      },
+      "modelUnload": {
+        "title": "Wyładowanie modelu",
+        "description": "Automatycznie zwalnia pamięć GPU/CPU po określonym czasie nieużywania",
+        "options": {
+          "never": "Nigdy",
+          "immediately": "Natychmiast",
+          "min2": "Po 2 minutach",
+          "min5": "Po 5 minutach",
+          "min10": "Po 10 minutach",
+          "min15": "Po 15 minutach",
+          "hour1": "Po 1 godzinie",
+          "sec15": "Po 15 sekundach (Debug)"
+        }
+      },
+      "customWords": {
+        "title": "Własne słowa",
+        "description": "Dodaj słowa, które często są źle rozpoznawane lub zapisywane podczas transkrypcji. System automatycznie poprawi podobnie brzmiące słowa, aby pasowały do Twojej listy.",
+        "placeholder": "Dodaj słowo",
+        "add": "Dodaj",
+        "remove": "Usuń {{word}}",
+        "duplicate": "\"{{word}}\" już istnieje"
+      },
+      "autoPunctuate": {
+        "label": "Automatyczna interpunkcja",
+        "description": "Automatycznie wstawia przecinki i interpunkcję końcową na podstawie struktury zdania (obsługa RU/EN)."
+      },
+      "autoCapitalize": {
+        "label": "Automatyczne wielkie litery",
+        "description": "Automatycznie zapisuje pierwszą literę zdań wielką literą."
+      },
+      "subtitles": {
+        "enable": {
+          "label": "Napisy na żywo",
+          "description": "Pokazuj transkrybowany tekst w czasie rzeczywistym pod kulą nagrywania."
+        },
+        "fontSize": {
+          "label": "Rozmiar napisów",
+          "description": "Rozmiar tekstu napisów na ekranie.",
+          "options": {
+            "small": "Mały",
+            "medium": "Średni",
+            "large": "Duży"
+          }
+        },
+        "maxChars": {
+          "label": "Długość napisów",
+          "description": "Maksymalna liczba znaków utrzymywanych na ekranie."
+        },
+        "refreshMs": {
+          "label": "Częstotliwość odświeżania",
+          "description": "Jak często napisy na żywo są aktualizowane podczas mówienia."
+        }
+      },
+      "commandMode": {
+        "label": "Tryb poleceń",
+        "description": "Rozpocznij dyktowanie od polecenia („przetłumacz na angielski\", „skróć\"), aby przekształcić tekst, lub zakończ słowami „naciśnij enter\", aby wysłać. Polecenia przekształcające wymagają dostawcy postprzetwarzania."
+      },
+      "selfCorrection": {
+        "label": "Autokorekta",
+        "description": "Gdy się poprawiasz („o 2, nie, o 3\"), zachowywana jest tylko poprawiona wersja."
+      },
+      "spokenLists": {
+        "label": "Listy głosowe",
+        "description": "Zamienia dyktowane wyliczenia („po pierwsze… po drugie…\") w listę numerowaną."
+      },
+      "devDictionary": {
+        "label": "Słownik programisty",
+        "description": "Ukierunkowuje transkrypcję na poprawną pisownię popularnych narzędzi i żargonu programistycznego (GitHub, Vercel, TypeScript…)."
+      },
+      "snippets": {
+        "title": "Fragmenty",
+        "description": "Mówione frazy wyzwalające, które rozwijają się w gotowy tekst (podpisy, linki).",
+        "triggerPlaceholder": "Fraza wyzwalająca",
+        "textPlaceholder": "Rozwija się w…",
+        "add": "Dodaj",
+        "duplicate": "Fragment „{{trigger}}\" już istnieje",
+        "remove": "Usuń fragment {{trigger}}"
+      },
+      "shellSkin": {
+        "title": "Powłoka pakietu",
+        "description": "Wybierz układ modułów pakietu audio: „Rail” to wąski panel boczny, „Home” to przegląd studia z kartami modułów, a „Deck” to układ w stylu DAW z zakładkami modułów u góry i stałym paskiem transportu.",
+        "options": {
+          "rail": "Rail",
+          "home": "Home",
+          "deck": "Deck"
+        }
+      }
+    },
+    "postProcessing": {
+      "title": "Postprocess",
+      "hotkey": {
+        "title": "Skrót klawiszowy"
+      },
+      "api": {
+        "title": "API (zgodne z OpenAI)",
+        "provider": {
+          "title": "Dostawca",
+          "description": "Wybierz dostawcę zgodnego z OpenAI."
+        },
+        "appleIntelligence": {
+          "title": "Apple Intelligence",
+          "description": "Działa całkowicie na urządzeniu. Nie wymaga klucza API ani dostępu do sieci.",
+          "requirements": "Wymaga komputera Mac z Apple Silicon i systemem macOS Tahoe (26.0) lub nowszym. Apple Intelligence musi być włączone w Ustawieniach systemowych.",
+          "unavailable": "Apple Intelligence nie jest dostępne na tym urządzeniu. Wymaga komputera Mac z Apple Silicon i systemem macOS Tahoe (26.0) lub nowszym z włączonym Apple Intelligence w Ustawieniach systemowych."
+        },
+        "baseUrl": {
+          "title": "Adres bazowy",
+          "description": "Bazowy adres API dla wybranego dostawcy. Tylko dostawca niestandardowy może być edytowany.",
+          "placeholder": "https://api.openai.com/v1"
+        },
+        "apiKey": {
+          "title": "Klucz API",
+          "description": "Klucz API dla wybranego dostawcy.",
+          "placeholder": "sk-..."
+        },
+        "model": {
+          "title": "Model",
+          "descriptionApple": "Podaj opcjonalny limit tokenów lub pozostaw domyślne ustawienie urządzenia.",
+          "descriptionCustom": "Podaj identyfikator modelu wymagany przez Twój niestandardowy endpoint.",
+          "descriptionDefault": "Wybierz model udostępniony przez wybranego dostawcę.",
+          "placeholderApple": "Apple Intelligence",
+          "placeholderWithOptions": "Wyszukaj lub wybierz model",
+          "placeholderNoOptions": "Wpisz nazwę modelu",
+          "refreshModels": "Odśwież modele"
+        }
+      },
+      "prompts": {
+        "title": "Prompt",
+        "selectedPrompt": {
+          "title": "Wybrany prompt",
+          "description": "Wybierz szablon do ulepszania transkrypcji lub utwórz nowy. Użyj ${output} w treści, aby odwołać się do przechwyconej transkrypcji."
+        },
+        "noPrompts": "Brak dostępnych promptów",
+        "selectPrompt": "Wybierz prompt",
+        "createNew": "Utwórz nowy prompt",
+        "promptLabel": "Etykieta promptu",
+        "promptLabelPlaceholder": "Wpisz nazwę promptu",
+        "promptInstructions": "Instrukcje promptu",
+        "promptInstructionsPlaceholder": "Wpisz instrukcje do wykonania po transkrypcji. Przykład: Popraw gramatykę i jasność dla następującego tekstu: ${output}",
+        "promptTip": "Wskazówka: użyj <code>${output}</code>, aby wstawić transkrybowany tekst do promptu.",
+        "updatePrompt": "Zaktualizuj prompt",
+        "deletePrompt": "Usuń prompt",
+        "createPrompt": "Utwórz prompt",
+        "cancel": "Anuluj",
+        "selectToEdit": "Wybierz prompt powyżej, aby zobaczyć i edytować jego szczegóły.",
+        "createFirst": "Kliknij 'Utwórz nowy prompt' powyżej, aby utworzyć pierwszy prompt postprocessingu."
+      }
+    },
+    "history": {
+      "title": "Historia",
+      "openFolder": "Otwórz folder nagrań",
+      "loading": "Wczytywanie historii...",
+      "empty": "Brak transkrypcji. Rozpocznij nagrywanie, aby zbudować historię!",
+      "copyToClipboard": "Kopiuj transkrypcję do schowka",
+      "save": "Zapisz transkrypcję",
+      "unsave": "Usuń z zapisanych",
+      "delete": "Usuń wpis",
+      "deleteError": "Nie udało się usunąć wpisu. Spróbuj ponownie.",
+      "retranscribe": "Transkrybuj ponownie",
+      "retranscribeError": "Nie udało się ponownie transkrybować. Spróbuj ponownie.",
+      "transcribing": "Transkrybuję...",
+      "transcriptionFailed": "Transkrypcja nie powiodła się. Możesz transkrybować ponownie za pomocą ikony ponowienia."
+    },
+    "debug": {
+      "title": "Debugowanie",
+      "logDirectory": {
+        "title": "Katalog logów",
+        "description": "Miejsce przechowywania plików logów"
+      },
+      "logLevel": {
+        "title": "Poziom logów",
+        "description": "Ustaw poziom szczegółowości logowania"
+      },
+      "updateChecks": {
+        "label": "Sprawdzaj aktualizacje",
+        "description": "Automatycznie sprawdzaj nowe wersje Echo"
+      },
+      "soundTheme": {
+        "label": "Motyw dźwiękowy",
+        "description": "Wybierz motyw dźwiękowy dla informacji o rozpoczęciu i zakończeniu nagrywania"
+      },
+      "wordCorrectionThreshold": {
+        "title": "Próg korekty słów",
+        "description": "Czułość dla własnych korekt słów"
+      },
+      "historyLimit": {
+        "title": "Limit historii",
+        "description": "Maksymalna liczba wpisów w historii",
+        "entries": "wpisy"
+      },
+      "recordingRetention": {
+        "title": "Automatyczne usuwanie nagrań",
+        "description": "Automatycznie usuwaj stare nagrania, aby zaoszczędzić miejsce",
+        "never": "Nigdy",
+        "preserveLimit": "Zachowaj ostatnie {{count}}",
+        "days3": "Po 3 dniach",
+        "weeks2": "Po 2 tygodniach",
+        "months3": "Po 3 miesiącach",
+        "placeholder": "Wybierz okres retencji..."
+      },
+      "alwaysOnMicrophone": {
+        "label": "Mikrofon zawsze aktywny",
+        "description": "Utrzymuj mikrofon aktywny dla szybszej reakcji"
+      },
+      "clamshellMicrophone": {
+        "title": "Mikrofon przy zamkniętej pokrywie",
+        "description": "Mikrofon używany, gdy pokrywa laptopa jest zamknięta"
+      },
+      "postProcessingToggle": {
+        "label": "Postprocess",
+        "description": "Włącz AI do ulepszania tekstu po transkrypcji"
+      },
+      "muteWhileRecording": {
+        "label": "Wycisz podczas nagrywania",
+        "description": "Wycisz dźwięk systemu podczas nagrywania"
+      },
+      "appendTrailingSpace": {
+        "label": "Dodaj spację na końcu",
+        "description": "Dodaj spację po wklejonej transkrypcji"
+      },
+      "keyboardImplementation": {
+        "title": "Implementacja klawiatury",
+        "description": "Wybierz backend dla skrótów klawiaturowych.",
+        "bindingsReset": "Skróty klawiaturowe były niekompatybilne i zostały zresetowane do wartości domyślnych"
+      },
+      "paths": {
+        "appData": "Dane aplikacji:",
+        "models": "Modele:",
+        "settings": "Ustawienia:"
+      },
+      "pasteDelay": {
+        "title": "Opóźnienie wklejania",
+        "description": "Opóźnienie przed wysłaniem klawisza wklejania (w milisekundach). Zwiększ, jeśli wklejany jest nieprawidłowy tekst."
+      },
+      "recordingBuffer": {
+        "title": "Dodatkowy bufor nagrywania",
+        "description": "Dodatkowy czas (w milisekundach) na kontynuowanie nagrywania po zwolnieniu klawisza, aby przechwycić końcowy dźwięk. 0 = brak dodatkowego bufora."
+      }
+    },
+    "about": {
+      "title": "O programie",
+      "version": {
+        "title": "Wersja",
+        "description": "Aktualna wersja Echo"
+      },
+      "appDataDirectory": {
+        "title": "Katalog danych aplikacji",
+        "description": "Miejsce, gdzie Echo przechowuje swoje dane"
+      },
+      "sourceCode": {
+        "title": "Kod źródłowy",
+        "description": "Zobacz kod źródłowy i współtwórz",
+        "button": "Zobacz na GitHub"
+      },
+      "acknowledgments": {
+        "title": "Podziękowania",
+        "whisper": {
+          "title": "Whisper.cpp",
+          "description": "Wydajne wykonywanie modelu rozpoznawania mowy Whisper od OpenAI",
+          "details": "Echo używa Whisper.cpp do szybkiego, lokalnego przetwarzania mowy na tekst. Dzięki niesamowitej pracy Georgi Gerganova i współtwórców."
+        }
+      },
+      "eliteEdition": "Lokalne dwujęzyczne dyktowanie"
+    },
+    "coach": {
+      "wpm": "WPM",
+      "fillers": "Fillers",
+      "pace": {
+        "slow": "slow",
+        "good": "good pace",
+        "fast": "fast"
+      },
+      "aggregate": "This view: avg {{wpm}} WPM · {{rate}}% fillers",
+      "toastEnabled": {
+        "title": "Coach toast",
+        "description": "Show a brief delivery summary after each dictation"
+      },
+      "title": "Coach",
+      "thisWeek": "this week",
+      "avgWpm": "avg WPM",
+      "fillerRate": "fillers",
+      "sessions": "dictations",
+      "vsPrev": "vs last week",
+      "trend": "Trend",
+      "windowDays7": "7d",
+      "windowDays30": "30d",
+      "windowAll": "All",
+      "streak": "Streak",
+      "streakDays": "{{count}}-day streak",
+      "streakBest": "best {{count}}",
+      "empty": "No sessions yet — dictate something to see progress.",
+      "belowAvg": "below your avg",
+      "aboveAvg": "above your avg"
+    },
+    "capture": {
+      "captureSuccess": "Saved to capture folder",
+      "captureError": "Voice capture failed — check the folder",
+      "dirLabel": "Voice capture folder",
+      "dirDescription": "Folder where dictated notes are saved when you start with a capture phrase (empty = off)",
+      "dirPlaceholder": "/path/to/your/notes/inbox",
+      "phrasesLabel": "Capture trigger phrases",
+      "phrasesDescription": "Comma-separated phrases that start a capture (e.g. capture note, save note)",
+      "phrasesPlaceholder": "capture note, save note"
+    },
+    "transcribe": {
+      "tab": "Transcribe",
+      "title": "Transcribe File",
+      "pickFile": "Pick Audio/Video File",
+      "noFile": "No file selected",
+      "timestamps": "Include timestamps",
+      "fmtInline": "Inline [MM:SS]",
+      "fmtJson": "JSON (Word-level)",
+      "fmtKaraoke": "Karaoke VTT",
+      "diarize": "Speaker diarization",
+      "speakersPlaceholder": "Speaker count hint",
+      "run": "Transcribe",
+      "working": "Transcribing...",
+      "copy": "Copy All",
+      "saveAs": "Save As...",
+      "cancel": "Cancel",
+      "cancelled": "Cancelled",
+      "progress": {
+        "decoding": "Decoding audio…",
+        "loadingModel": "Loading model…",
+        "transcribing": "Transcribing…",
+        "diarizing": "Identifying speakers…",
+        "formatting": "Formatting…",
+        "done": "Done"
+      },
+      "saveTo": "Save to…",
+      "savedTo": "Saved to {{path}}",
+      "diarizeCliNote": "Diarization runs on CPU and is slow for long files — and an in-app run can stop if you switch tabs. For reliable speaker-labelled output, use the CLI:\necho --transcribe-file \"FILE\" -o \"OUT.txt\" --diarize --format speaker",
+      "translate": "Przetłumacz na",
+      "translateNone": "Brak tłumaczenia"
+    },
+    "assistant": {
+      "title": "Assistant",
+      "description": "Personal AI assistant that can answer questions and help with tasks.",
+      "enable": {
+        "label": "Enable Assistant",
+        "description": "Toggle assistant mode on or off."
+      },
+      "systemPrompt": {
+        "label": "System Prompt",
+        "description": "The base personality and instructions for the assistant. If empty, uses the default instructions."
+      },
+      "systemPromptPlaceholder": "You are Echo, a concise, friendly voice assistant...",
+      "tryIt": "Try it",
+      "ask": "Ask",
+      "speakReply": "Speak reply"
+    },
+    "tts": {
+      "title": "Voice (Text-to-Speech)",
+      "description": "Echo can speak agent questions and replies aloud.",
+      "speakAnswers": "Speak agent questions aloud",
+      "voice": "Voice",
+      "voiceAuto": "Auto (by language)",
+      "localEngine": "Silnik lokalny",
+      "localEngineSupertonic": "Supertonic (neuronowy, 31 języków)",
+      "localEnginePiper": "Piper (starszy)",
+      "supertonicVoice": "Głos Supertonic",
+      "kittenVoice": "Głos Kitten",
+      "downloadVoices": "Pobierz głosy Supertonic (~384 MB)",
+      "downloadingVoices": "Pobieranie… {{percent}}%",
+      "rate": "Speaking rate",
+      "testVoice": "Test voice",
+      "localEngineKitten": "Kitten (English only, compact)"
+    },
+    "tutor": {
+      "enable": {
+        "label": "Language Tutor",
+        "description": "Enable scoring and feedback for pronunciation practice."
+      },
+      "practice": "Practice",
+      "reference": "Reference Phrase",
+      "spoken": "What you said",
+      "score": "Score",
+      "overall": "Overall",
+      "note": "Note",
+      "language": "Language",
+      "record": "Record",
+      "stopRecording": "Stop",
+      "transcribing": "Transcribing…",
+      "spokenHeard": "Heard: “{{spoken}}”",
+      "phonemeUnavailable": "Per-phoneme compare needs the bundled espeak (Windows). Showing word-level match.",
+      "micError": "Couldn't access the microphone.",
+      "youSaid": "you said {{ipa}}"
+    },
+    "karaoke": {
+      "title": "Karaoke",
+      "subtitle": "Zaimportuj utwór, śpiewaj i zdobądź ocenę",
+      "custom": "Custom: {{name}}",
+      "import": "Import",
+      "lyricsLabel": "Lyrics (Space separated words for timing sync)",
+      "seconds": "{{val}}s",
+      "speedSlow": "0.75x (Slow)",
+      "speedNormal": "1.0x (Normal)",
+      "speedFast": "1.25x (Fast)",
+      "scoreTitle": "Pronunciation Score",
+      "match": "match",
+      "alignmentBreakdown": "Word Alignment breakdown",
+      "singAlong": "Sing along",
+      "singStop": "Stop singing",
+      "pitchScoreTitle": "Pitch accuracy",
+      "pitchScoreValue": "{{pct}}% on pitch",
+      "micError": "Couldn't access the microphone. Playing the reference only.",
+      "customApprox": "Pitch target for custom audio is approximate (best for solo voice)."
+    },
+    "course": {
+      "subtitle": "Personal mentorship & Echo guidance",
+      "tabCourse": "Course",
+      "tabDiary": "Diary",
+      "lesson": "Lesson {{n}}",
+      "completed": "Done",
+      "backToLessons": "Back to lessons",
+      "exercisesHeading": "Practice exercises:",
+      "backToExercises": "Back to exercises",
+      "instructionLabel": "Exercise instruction",
+      "howTo": "How to do it:",
+      "practiceHeading": "Practice & reporting",
+      "recordTitle": "Record exercise",
+      "recording": "Recording...",
+      "recordHint": "Record a fragment of your practice",
+      "listen": "Listen:",
+      "reportLabel": "Describe your experience (daily report)",
+      "reportPlaceholder": "Describe how it went and any difficulties you faced...",
+      "submitting": "Submitting...",
+      "submit": "Send to Echo mentor",
+      "recommendations": "Echo mentor recommendations",
+      "diaryEmptyTitle": "Diary is empty",
+      "diaryEmptyBody": "Complete any exercise in the Course tab and submit your first report to get Echo's feedback.",
+      "lessonReport": "Lesson {{n}}: {{name}}",
+      "task": "Exercise",
+      "reviewed": "Reviewed",
+      "myReport": "My report:",
+      "analysis": "Echo mentor analysis:",
+      "toastRecStart": "Recording started. Practise now!",
+      "toastMicFail": "Failed to access microphone.",
+      "toastRecStop": "Recording stopped.",
+      "toastFillReport": "Please fill in your report first.",
+      "toastLessonDone": "Congratulations! You completed: {{title}}",
+      "toastSubmitted": "Report submitted and analyzed by your mentor.",
+      "toastCoachFail": "Failed to query coach. Check your LLM settings."
+    },
+    "handpan": {
+      "subtitle": "Multi-Scale Hang Drum",
+      "selectScale": "Select scale",
+      "ringTime": "Ring Time (Sustain)",
+      "hardness": "Strike Hardness",
+      "reverb": "Reverb Space",
+      "help": "Press keyboard keys 1 to 9 to pluck the corresponding notes, or click/tap directly on the drum fields.",
+      "keyLabel": "Key {{k}}"
+    },
+    "audio": {
+      "title": "Audio",
+      "meter": {
+        "title": "Input Level",
+        "clip": "Clip",
+        "noDevice": "No input device — select a microphone to see levels.",
+        "idle": "Waiting for input…"
+      },
+      "gain": {
+        "title": "Input Gain",
+        "description": "Boost or cut the microphone signal before it is metered and dictated (0 dB = no change)."
+      },
+      "monitor": {
+        "title": "Monitor input",
+        "description": "Hear your microphone live in headphones to tune gain and mic position. Use headphones — monitoring through speakers can cause feedback.",
+        "device": "Monitor output",
+        "deviceDescription": "Where you hear yourself. Route to headphones to avoid feedback.",
+        "volume": "Monitor volume",
+        "volumeDescription": "How loud you hear yourself. Does not change the captured or dictated audio.",
+        "feedbackWarning": "Monitoring off: feedback detected.",
+        "deviceError": "Monitoring stopped: audio output unavailable.",
+        "inputLost": "Monitoring stopped: input device lost."
+      },
+      "spectrum": {
+        "title": "Spectrum",
+        "peakHold": "Hold",
+        "freeze": "Freeze",
+        "idle": "Waiting for input…"
+      },
+      "deviceHealth": {
+        "title": "Urządzenie",
+        "noDevice": "Brak urządzenia wejściowego",
+        "noFacts": "Strumień nie jest otwarty",
+        "noSignal": "Brak sygnału",
+        "reconnect": "Połącz ponownie",
+        "reconnectFailed": "Nie udało się ponownie otworzyć urządzenia wejściowego",
+        "status": {
+          "ok": "Sygnał obecny",
+          "starting": "Waiting for the first frame…",
+          "silent": "Mikrofon jest wyciszony — sprawdź, czy nie jest wyłączony",
+          "stalled": "Urządzenie przestało przesyłać dźwięk",
+          "unavailable": "Urządzenie niedostępne",
+          "unknown": "Sprawdzanie…"
+        }
+      }
+    },
+    "practice": {
+      "title": "Daily Practice",
+      "day": "Day {{day}}",
+      "streak": "streak: {{count}}",
+      "tab": {
+        "session": "Session",
+        "beforeAfter": "Before / After"
+      },
+      "record": "Record",
+      "stop": "Stop",
+      "done": "Done",
+      "oneMore": "One more",
+      "sessionDone": "Today's session complete!",
+      "sessionDoneHint": "Streak: {{count}} day(s). Come back tomorrow.",
+      "courseDone": "Course complete!",
+      "courseDoneHint": "Pick another course to keep practicing.",
+      "beforeAfterTitle": "Before / After",
+      "beforeAfterHint": "Record a 60-second free reading — the same check every time. Your first take is Point A; later takes show the progress you can hear.",
+      "recordBaseline": "Record Point A",
+      "recordCheck": "Record a new check",
+      "baseline": "Point A",
+      "latest": "Now",
+      "latestPending": "Now — not yet",
+      "latestHint": "Record a second take after a few sessions to compare.",
+      "noTakes": "No takes yet — record your Point A to start.",
+      "allTakes": "{{count}} takes total"
+    },
+    "lingua": {
+      "wizardTitle": "Linguistic profile",
+      "pickLanguage": "Which language are you entering?",
+      "multiHint": "multiple answers welcome",
+      "back": "Back",
+      "next": "Next",
+      "finish": "Begin",
+      "newSession": "New session",
+      "redoProfile": "Redo profile",
+      "emptyHint": "Say hello — the tutor will open the first cycle from your profile.",
+      "thinking": "the field is tuning…",
+      "inputPlaceholder": "Write to the tutor…"
+    },
+    "prompter": {
+      "title": "Prompter",
+      "subtitle": "Local speech-following teleprompter",
+      "scriptLabel": "Script",
+      "scriptPlaceholder": "Paste Markdown table (| id | t | text | broll | dur |) or lines.json here...",
+      "uploadFile": "Upload file",
+      "openStage": "Open Stage",
+      "linesCount": "Loaded {{count}} lines",
+      "parseError": "Script error: {{error}}",
+      "emptyHint": "Paste or upload a script to begin",
+      "settingsTitle": "Prompter Settings",
+      "mode": "Mode",
+      "modeVoice": "Voice (STT)",
+      "modeAuto": "Auto (Paced)",
+      "modeManual": "Manual",
+      "fontSize": "Font size",
+      "columnWidth": "Column width",
+      "maxWords": "Words per line",
+      "tempo": "Tempo",
+      "leadTime": "Countdown (lead)",
+      "gapTime": "Pause between lines (gap)",
+      "anchors": "Word anchors",
+      "mirror": "Mirror mode",
+      "paused": "Paused",
+      "playing": "Active",
+      "listening": "Listening...",
+      "waitingModel": "Waiting for model...",
+      "exit": "Exit",
+      "prev": "Previous",
+      "play": "Start",
+      "pause": "Pause",
+      "next": "Next",
+      "restart": "Restart",
+      "slower": "Slower",
+      "faster": "Faster",
+      "hotkeyHint": "Space: play/pause · Arrows/JK: line · R: restart · +/-: font · [/]: tempo · M: mirror · C: col · B: anchor · V/A: mode · Esc: exit",
+      "unitPx": "{{value}} px",
+      "unitCh": "{{value}} ch",
+      "unitTempo": "{{value}}x",
+      "unitSec": "{{value}} s"
+    }
+  },
+  "footer": {
+    "downloadingModel": "Pobieranie {{model}}...",
+    "checkingUpdates": "Sprawdzanie aktualizacji...",
+    "updateAvailable": "Dostępna aktualizacja: {{version}}",
+    "updateAvailableShort": "Dostępna aktualizacja",
+    "upToDate": "Aktualne",
+    "downloadUpdate": "Pobierz aktualizację",
+    "restart": "Uruchom ponownie",
+    "updateCheckingDisabled": "Sprawdzanie aktualizacji wyłączone",
+    "downloading": "Pobieranie... {{progress}}%",
+    "installing": "Instalowanie...",
+    "preparing": "Przygotowywanie...",
+    "checkForUpdates": "Sprawdź aktualizacje",
+    "portableUpdateTitle": "Manual update required",
+    "portableUpdateMessage": "Portable installs cannot be updated automatically. To update: download the latest NSIS installer from GitHub Releases, install it to the same folder, then copy your Data/ folder (settings, models, recordings) from the old version to the new one.",
+    "portableUpdateButton": "Open GitHub Releases"
+  },
+  "common": {
+    "loading": "Wczytywanie...",
+    "save": "Zapisz",
+    "cancel": "Anuluj",
+    "reset": "Resetuj",
+    "add": "Dodaj",
+    "remove": "Usuń",
+    "delete": "Usuń",
+    "edit": "Edytuj",
+    "create": "Utwórz",
+    "update": "Aktualizuj",
+    "close": "Zamknij",
+    "open": "Otwórz",
+    "default": "Domyślne",
+    "enabled": "Włączone",
+    "disabled": "Wyłączone",
+    "on": "Włącz",
+    "off": "Wyłącz",
+    "yes": "Tak",
+    "no": "Nie",
+    "noOptionsFound": "Nie znaleziono opcji"
+  },
+  "accessibility": {
+    "permissionsRequired": "Wymagane uprawnienia dostępności",
+    "permissionsDescription": "Echo potrzebuje uprawnień dostępności, aby wpisywać transkrybowany tekst.",
+    "openSettings": "Otwórz ustawienia systemowe",
+    "dismiss": "Zamknij"
+  },
+  "errors": {
+    "loadDirectory": "Błąd wczytywania katalogu: {{error}}",
+    "micPermissionDeniedTitle": "Odmowa dostępu do mikrofonu",
+    "micPermissionDenied": {
+      "generic": "System operacyjny odmówił dostępu do mikrofonu. Przyznaj uprawnienia do mikrofonu w ustawieniach systemowych.",
+      "windows": "Włącz dostęp do mikrofonu w Ustawienia → Prywatność i zabezpieczenia → Mikrofon (w tym dostęp aplikacji klasycznych).",
+      "macos": "Przyznaj dostęp do mikrofonu w Ustawienia systemowe → Prywatność i ochrona → Mikrofon.",
+      "linux": "Przyznaj dostęp do mikrofonu w ustawieniach dźwięku lub prywatności systemu."
+    },
+    "noInputDeviceTitle": "Nie znaleziono mikrofonu",
+    "noInputDevice": "Nie wykryto żadnego urządzenia wejściowego audio. Podłącz mikrofon lub słuchawki i spróbuj ponownie.",
+    "recordingFailed": "Nie udało się rozpocząć nagrywania: {{error}}",
+    "modelLoadFailed": "Nie udało się załadować modelu: {{model}}",
+    "modelLoadFailedUnknown": "nieznany model",
+    "pasteFailedTitle": "Nie udało się wkleić tekstu",
+    "pasteFailed": "Nie można było wkleić tekstu do aktywnej aplikacji.",
+    "renderingSettingsTitle": "Błąd renderowania ustawień",
+    "renderingSettingsDescription": "Brak komponentu dla sekcji „{{section}}”."
+  },
+  "appLanguage": {
+    "title": "Język aplikacji",
+    "description": "Zmień język interfejsu Echo"
+  },
+  "overlay": {
+    "transcribing": "Transkrypcja...",
+    "processing": "Przetwarzanie...",
+    "cancel": "Anuluj nagrywanie",
+    "preparing": "Przygotowywanie…",
+    "movingToWindow": "przenoszenie do aktywnego okna",
+    "loadingModel": "ładowanie modelu…",
+    "localBadge": "lokalnie"
+  },
+  "meetingCopilot": {
+    "launch": "Meeting",
+    "recording": "REC",
+    "idle": "Idle",
+    "both": "me + others",
+    "micOnly": "mic only",
+    "stop": "Stop",
+    "close": "Close",
+    "me": "me",
+    "others": "others",
+    "waiting": "Listening…",
+    "error": "Couldn't start capture. Check your microphone and try again.",
+    "consentTitle": "This records all participants",
+    "consentBody": "You are responsible for obtaining consent from everyone in the meeting before recording.",
+    "consentCancel": "Cancel",
+    "consentAccept": "I will",
+    "save": {
+      "save": "Save",
+      "saving": "Saving…",
+      "savedTo": "Saved to {{path}}"
+    },
+    "analysis": {
+      "business": "Business",
+      "session": "Session",
+      "analyze": "Analyze",
+      "analyzing": "Analyzing…",
+      "copy": "Copy",
+      "copied": "Copied",
+      "retry": "Retry",
+      "destination": "Sends transcript to {{label}}",
+      "sessionWarning": "This Session analysis will be sent to a non-local LLM.",
+      "summary": "Summary",
+      "keyPoints": "Key points",
+      "actionItems": "Action items",
+      "openQuestions": "Open questions",
+      "subjective": "Subjective",
+      "objective": "Objective",
+      "assessment": "Assessment",
+      "plan": "Plan"
+    },
+    "council": {
+      "consult": "Consult council",
+      "consulting": "Consulting…",
+      "synthesis": "Synthesis",
+      "convergences": "Convergences",
+      "divergences": "Divergences",
+      "target": "Council via {{url}}",
+      "warning": "The council endpoint is not local — session content will leave this machine."
+    },
+    "doc": {
+      "notesLabel": "Notes",
+      "notesGroup": "Notes",
+      "actionsGroup": "Actions",
+      "councilGroup": "Council",
+      "transcript": "Transcript",
+      "done": "Ended",
+      "emptyHint": "Analyze the transcript to generate notes and actions."
+    }
+  },
+  "agentPanel": {
+    "from": "Question from {{source}}",
+    "typeOrDictate": "Type — or answer by voice with your dictation hotkey",
+    "yes": "Yes",
+    "no": "No",
+    "dismiss": "Dismiss",
+    "timeLeft": "{{count}}s"
+  },
+  "shell": {
+    "modules": {
+      "dictate": "Dyktowanie",
+      "assistant": "Asystent",
+      "vocal": "Wokal",
+      "language": "Język",
+      "clone": "Klonowanie",
+      "studio": "Studio"
+    },
+    "rail": {
+      "navLabel": "Moduły pakietu",
+      "settings": "Ustawienia",
+      "backToSuite": "Powrót do pakietu"
+    },
+    "audioBar": {
+      "defaultDevice": "Domyślny mikrofon",
+      "noModel": "Nie wybrano modelu",
+      "model": "STT",
+      "hotkey": "Skrót klawiszowy",
+      "loadingModel": "Ładowanie modelu…",
+      "localOnly": "Wszystko na urządzeniu · 0 bajtów na zewnątrz"
+    },
+    "placeholder": {
+      "comingSoon": "Wkrótce"
+    },
+    "home": {
+      "greetingLead": "Studio",
+      "greetingEmphasis": "otwarte",
+      "paletteHint": "Wpisz lub powiedz polecenie — „rozpocznij dyktowanie”, „otwórz historię”…",
+      "kbdHint": "Ctrl+K",
+      "breadcrumbHome": "Strona główna studia",
+      "soonTag": "Wkrótce",
+      "cardSubtitle": {
+        "dictate": "Dyktuj w dowolnej aplikacji",
+        "assistant": "Pytaj, streszczaj, podsumowuj",
+        "vocal": "Rozgrzej i trenuj głos",
+        "language": "Ćwicz wymowę i akcent",
+        "clone": "Twój głos, sklonowany do narracji",
+        "studio": "Inżynieria dźwięku i piosenek"
+      }
+    },
+    "palette": {
+      "placeholder": "Szukaj poleceń…",
+      "empty": "Brak pasujących poleceń",
+      "goToModule": "Przejdź do {{module}}",
+      "switchShell": "Przełącz na powłokę {{shell}}",
+      "startDictation": "Rozpocznij dyktowanie",
+      "history": "Historia",
+      "settings": "Ustawienia",
+      "escHint": "Esc"
+    },
+    "deck": {
+      "transportLabel": "Transport",
+      "transport": {
+        "recIdleAria": "Rozpocznij dyktowanie (globalny skrót: {{hotkey}})",
+        "recRecordingAria": "Trwa nagrywanie — zatrzymaj globalnym skrótem",
+        "recProcessingAria": "Przetwarzanie",
+        "timecodeLabel": "Czas sesji",
+        "inLabel": "IN",
+        "outLabel": "OUT",
+        "monitor": "Monitor"
+      }
+    }
+  },
+  "micTranscribe": {
+    "start": "Wprowadzanie głosowe",
+    "stop": "Zatrzymaj nagrywanie",
+    "listening": "Słucham… naciśnij stop, gdy skończysz",
+    "transcribing": "Transkrypcja…",
+    "errors": {
+      "mic": "Brak dostępu do mikrofonu.",
+      "appDir": "Nie znaleziono folderu aplikacji dla nagrania: {{detail}}",
+      "write": "Nie udało się zapisać nagrania: {{detail}}",
+      "transcribe": "Rozpoznawanie mowy nie powiodło się: {{detail}}"
+    }
+  }
+}

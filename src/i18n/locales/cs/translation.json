@@ -1,0 +1,1192 @@
+{
+  "tray": {
+    "settings": "Nastavení...",
+    "checkUpdates": "Zkontrolovat aktualizace...",
+    "copyLastTranscript": "Zkopírovat poslední přepis",
+    "unloadModel": "Uvolnit model",
+    "model": "Model",
+    "quit": "Ukončit",
+    "cancel": "Zrušit"
+  },
+  "sidebar": {
+    "general": "Obecné",
+    "models": "Modely",
+    "advanced": "Pokročilé",
+    "postProcessing": "Následné zpracování",
+    "history": "Historie",
+    "debug": "Ladění",
+    "about": "O aplikaci",
+    "coach": "Coach",
+    "transcribe": "Transcribe File",
+    "assistant": "Assistant",
+    "tts": "Voice",
+    "tutor": "Tutor",
+    "dictionTraining": "Diction & Clarity",
+    "menVoice": "Men's Voice",
+    "womenVoice": "Women's Voice",
+    "voiceTraining": "Voice Training",
+    "onlineTraining": "Online Speaking",
+    "oratoryTraining": "Public Speaking",
+    "speechImprov": "Improvise",
+    "toastTraining": "Toast Art",
+    "readingTraining": "Artistic Reading",
+    "rhetoricTraining": "Kids Rhetoric",
+    "cameraTraining": "On Camera",
+    "handpan": "Handpan",
+    "karaoke": "Karaoke",
+    "audio": "Audio",
+    "practice": "Daily Practice",
+    "linguaTutor": "Lingua Tutor",
+    "prompter": "Prompter"
+  },
+  "onboarding": {
+    "subtitle": "Nastavte si rozpoznávání řeči v několika rychlých krocích.",
+    "recommended": "Doporučeno",
+    "download": "Stáhnout",
+    "downloading": "Stahování...",
+    "customModelDescription": "Oficiálně nepodporováno",
+    "downloadFailed": "Stahování se nezdařilo. Zkuste to prosím znovu.",
+    "modelCard": {
+      "accuracy": "přesnost",
+      "speed": "rychlost"
+    },
+    "models": {
+      "small": {
+        "name": "Whisper Small",
+        "description": "Rychlý a poměrně přesný."
+      },
+      "medium": {
+        "name": "Whisper Medium",
+        "description": "Dobrá přesnost, střední rychlost"
+      },
+      "turbo": {
+        "name": "Whisper Turbo",
+        "description": "Vyvážená přesnost a rychlost."
+      },
+      "large": {
+        "name": "Whisper Large",
+        "description": "Dobrá přesnost, ale pomalý."
+      },
+      "parakeet-tdt-0.6b-v2": {
+        "name": "Parakeet V2",
+        "description": "Pouze angličtina. Nejlepší model pro anglicky mluvící."
+      },
+      "parakeet-tdt-0.6b-v3": {
+        "name": "Parakeet V3",
+        "description": "Rychlý a přesný"
+      },
+      "moonshine-base": {
+        "name": "Moonshine Base",
+        "description": "Velmi rychlý, pouze angličtina. Dobře zvládá přízvuky."
+      },
+      "moonshine-tiny-streaming-en": {
+        "name": "Moonshine V2 Tiny",
+        "description": "Ultrarychlý, pouze angličtina"
+      },
+      "moonshine-small-streaming-en": {
+        "name": "Moonshine V2 Small",
+        "description": "Rychlý, pouze angličtina. Dobrý poměr rychlosti a přesnosti."
+      },
+      "moonshine-medium-streaming-en": {
+        "name": "Moonshine V2 Medium",
+        "description": "Pouze angličtina. Vysoká kvalita."
+      },
+      "breeze-asr": {
+        "name": "Breeze ASR",
+        "description": "Optimalizováno pro tchajwanskou mandarínštinu. Podpora přepínání jazyků."
+      },
+      "sense-voice-int8": {
+        "name": "SenseVoice",
+        "description": "Velmi rychlý. Čínština, angličtina, japonština, korejština, kantonština."
+      },
+      "gigaam-v3-e2e-ctc": {
+        "name": "GigaAM v3",
+        "description": "Rozpoznávání ruské řeči. Rychlé a přesné."
+      },
+      "canary-180m-flash": {
+        "name": "Canary 180M Flash",
+        "description": "Velmi rychlý. Angličtina, němčina, španělština, francouzština. Podporuje překlad."
+      },
+      "canary-1b-v2": {
+        "name": "Canary 1B v2",
+        "description": "Přesný vícejazyčný. 25 evropských jazyků. Podporuje překlad."
+      },
+      "cohere-int8": {
+        "name": "Cohere",
+        "description": "Velký, pomalejší, ale velmi přesný vícejazyčný model."
+      }
+    },
+    "errors": {
+      "loadModels": "Nepodařilo se načíst dostupné modely",
+      "downloadModel": "Nepodařilo se stáhnout model: {{error}}"
+    },
+    "permissions": {
+      "title": "Vyžadována oprávnění",
+      "description": "Echo potřebuje několik oprávnění pro správné fungování.",
+      "microphone": {
+        "title": "Přístup k mikrofonu",
+        "description": "Potřebný pro zachycení vašeho hlasu k přepisu."
+      },
+      "accessibility": {
+        "title": "Přístup k usnadnění",
+        "description": "Potřebný pro psaní přepsaného textu do vašich aplikací."
+      },
+      "grant": "Udělit oprávnění",
+      "granted": "Uděleno",
+      "waiting": "Čekání...",
+      "allGranted": "Vše připraveno!",
+      "errors": {
+        "checkFailed": "Nepodařilo se zkontrolovat oprávnění. Zkuste to prosím znovu.",
+        "requestFailed": "Nepodařilo se požádat o oprávnění. Zkuste to prosím znovu."
+      }
+    },
+    "title": "Vítejte v Echo",
+    "next": "Dále",
+    "back": "Zpět",
+    "skip": "Přeskočit",
+    "finish": "Dokončit",
+    "openSettings": "Otevřít nastavení",
+    "step": {
+      "language": {
+        "title": "Jazyk diktování",
+        "hint": "Vyberte svůj hlavní jazyk pro rozpoznávání hlasu a rozhraní."
+      },
+      "model": {
+        "title": "Model přepisu",
+        "hint": "Vyberte ASR model optimalizovaný pro rychlost nebo přesnost."
+      },
+      "hotkey": {
+        "title": "Globální klávesová zkratka",
+        "hint": "Použijte tuto zkratku kdekoli pro zahájení diktování."
+      },
+      "tryout": {
+        "title": "Vyzkoušet diktování",
+        "hint": "Stiskněte zkratku a řekněte zkušební frázi pro ověření."
+      },
+      "enhance": {
+        "title": "AI post-processing",
+        "hint": "Volitelně nastavte úpravu textu pomocí AI."
+      }
+    }
+  },
+  "modelSelector": {
+    "custom": "Vlastní",
+    "active": "Aktivní",
+    "noModelsAvailable": "Nejsou dostupné žádné modely",
+    "verifying": "Ověřování {{modelName}}...",
+    "verifyingGeneric": "Ověřování...",
+    "extracting": "Rozbaluji {{modelName}}...",
+    "extractingMultiple": "Rozbaluji {{count}} modelů...",
+    "extractingGeneric": "Rozbalování...",
+    "downloading": "Stahování {{percentage}}%",
+    "downloadingMultiple": "Stahování {{count}} modelů...",
+    "modelReady": "Model připraven",
+    "loading": "Načítám {{modelName}}...",
+    "loadingGeneric": "Načítání...",
+    "modelError": "Chyba modelu",
+    "modelUnloaded": "Model uvolněn",
+    "noModelDownloadRequired": "Žádný model - je nutné stáhnout",
+    "deleteModel": "Smazat {{modelName}}",
+    "switching": "Přepínání...",
+    "downloadSpeed": "{{speed}} MB/s",
+    "capabilities": {
+      "languageSelection": "Podporuje více vstupních jazyků",
+      "multiLanguage": "Vícejazyčný",
+      "translation": "Umí překládat do angličtiny",
+      "translate": "Přeložit do angličtiny",
+      "singleLanguage": "Podporuje pouze tento jazyk",
+      "languageOnly": "Pouze {{language}}"
+    },
+    "cancel": "Zrušit",
+    "cancelDownload": "Zrušit stahování"
+  },
+  "settings": {
+    "modelSettings": {
+      "title": "Nastavení {{model}}",
+      "noSettingsNeeded": "Tento model funguje automaticky bez nutnosti konfigurace."
+    },
+    "models": {
+      "title": "Modely přepisu",
+      "description": "Vyberte model přepisu nebo stáhněte další modely. Různé modely nabízejí různé úrovně přesnosti a rychlosti.",
+      "downloaded": "Staženo",
+      "available": "K dispozici ke stažení",
+      "deleteConfirm": "Opravdu chcete smazat {{modelName}}? Pro opětovné použití jej budete muset znovu stáhnout.",
+      "deleteActiveConfirm": "{{modelName}} je váš aktivní model. Jeho smazáním se zastaví přepisy, dokud nevyberete nový model. Opravdu chcete pokračovat?",
+      "deleteTitle": "Smazat model",
+      "filters": {
+        "all": "Vše",
+        "multiLanguage": "Vícejazyčný",
+        "translation": "Překlad",
+        "allLanguages": "Všechny jazyky"
+      },
+      "noModelsMatch": "Tomuto filtru neodpovídají žádné modely.",
+      "yourModels": "Stažené modely",
+      "availableModels": "Dostupné ke stažení"
+    },
+    "general": {
+      "title": "Obecné",
+      "shortcut": {
+        "title": "Zkratky Echo",
+        "description": "Nastavte klávesové zkratky pro spuštění nahrávání řeči na text",
+        "loading": "Načítám zkratky...",
+        "none": "Žádné zkratky nejsou nastavené",
+        "notFound": "Zkratka nenalezena",
+        "pressKeys": "Stiskněte klávesy...",
+        "bindings": {
+          "transcribe": {
+            "name": "Zkratka přepisu",
+            "description": "Klávesová zkratka pro nahrávání a přepis vašeho hlasu."
+          },
+          "cancel": {
+            "name": "Zkratka zrušení",
+            "description": "Klávesová zkratka pro zrušení aktuálního nahrávání."
+          },
+          "transcribe_with_post_process": {
+            "name": "Klávesa pro následné zpracování",
+            "description": "Volitelné: Vyhrazená klávesová zkratka, která vždy použije AI následné zpracování na váš přepis."
+          }
+        },
+        "errors": {
+          "restore": "Nepodařilo se obnovit původní zkratku",
+          "set": "Nepodařilo se nastavit zkratku: {{error}}",
+          "reset": "Nepodařilo se vrátit zkratku na původní hodnotu"
+        }
+      },
+      "language": {
+        "title": "Jazyk",
+        "description": "Vyberte jazyk rozpoznávání řeči. Auto jazyk určí automaticky, zatímco výběr konkrétního jazyka může zlepšit přesnost.",
+        "descriptionUnsupported": "Model Parakeet rozpozná jazyk automaticky. Ruční výběr není potřeba.",
+        "searchPlaceholder": "Hledat jazyky...",
+        "noResults": "Žádné jazyky nenalezeny",
+        "auto": "Auto"
+      },
+      "pushToTalk": {
+        "label": "Stisk a mluv",
+        "description": "Podržte pro nahrávání, uvolněte pro zastavení"
+      }
+    },
+    "sound": {
+      "title": "Zvuk",
+      "microphone": {
+        "title": "Mikrofon",
+        "description": "Vyberte preferované zařízení mikrofonu",
+        "placeholder": "Vyberte mikrofon...",
+        "loading": "Načítání..."
+      },
+      "audioFeedback": {
+        "label": "Zvuková odezva",
+        "description": "Přehrát zvuk při zahájení a ukončení nahrávání"
+      },
+      "outputDevice": {
+        "title": "Výstupní zařízení",
+        "description": "Vyberte preferované výstupní zařízení pro zvuky odezvy",
+        "placeholder": "Vyberte výstupní zařízení...",
+        "loading": "Načítání..."
+      },
+      "volume": {
+        "title": "Hlasitost",
+        "description": "Upravte hlasitost zvukové odezvy"
+      }
+    },
+    "advanced": {
+      "title": "Pokročilé",
+      "groups": {
+        "app": "Aplikace",
+        "output": "Výstup",
+        "transcription": "Přepis",
+        "history": "Historie",
+        "experimental": "Experimentální",
+        "subtitles": "Titulky",
+        "voiceCommands": "Hlasové příkazy",
+        "shell": "Rozhraní"
+      },
+      "experimentalToggle": {
+        "label": "Experimentální funkce",
+        "description": "Povolit experimentální funkce, které jsou stále ve vývoji."
+      },
+      "lazyStreamClose": {
+        "label": "Ponechat mikrofon zapnutý mezi přepisy",
+        "description": "Ponechá stream mikrofonu otevřený po dobu 30 sekund po zastavení nahrávání, čímž se sníží latence při opakovaném přepisu. Může zhoršit kvalitu zvuku Bluetooth."
+      },
+      "acceleration": {
+        "whisper": {
+          "title": "Akcelerace Whisper",
+          "description": "Hardwarová akcelerace pro modely Whisper. Automatický režim používá GPU, pokud je k dispozici (Metal na macOS, Vulkan na Windows/Linux)."
+        },
+        "ort": {
+          "title": "Akcelerace ONNX",
+          "description": "Hardwarová akcelerace pro modely ONNX (Parakeet, Canary, Moonshine atd.). DirectML na Windows je experimentální. Modely nemusí správně přepisovat."
+        },
+        "gpuDevice": {
+          "title": "GPU zařízení",
+          "description": "Vyberte, který GPU použít pro Whisper. Automaticky vybere dedikovaný GPU.",
+          "auto": "Automaticky"
+        }
+      },
+      "startHidden": {
+        "label": "Spouštět skrytě",
+        "description": "Spustit do systémové lišty bez otevření okna."
+      },
+      "autostart": {
+        "label": "Spouštět při startu",
+        "description": "Automaticky spustit Echo po přihlášení do počítače."
+      },
+      "showTrayIcon": {
+        "label": "Zobrazit ikonu v systémové liště",
+        "description": "Zobrazit ikonu Echo v systémové liště."
+      },
+      "overlay": {
+        "title": "Pozice překryvu",
+        "description": "Zobrazovat vizuální překryv během nahrávání a přepisu. Na Linuxu je doporučeno 'Žádné'.",
+        "options": {
+          "none": "Žádné",
+          "bottom": "Dole",
+          "top": "Nahoře"
+        }
+      },
+      "pasteMethod": {
+        "title": "Způsob vložení",
+        "description": "Vyberte, jak se text vkládá. Přímé: simuluje psaní přes systémový vstup. Žádné: přeskočí vložení a aktualizuje pouze historii/schránku.",
+        "options": {
+          "clipboard": "Schránka ({{modifier}}+V)",
+          "clipboardCtrlShiftV": "Schránka (Ctrl+Shift+V)",
+          "clipboardShiftInsert": "Schránka (Shift+Insert)",
+          "direct": "Přímé",
+          "none": "Žádné",
+          "externalScript": "Externí skript"
+        },
+        "externalScriptPlaceholder": "/cesta/k/vasemu/skriptu.sh"
+      },
+      "typingTool": {
+        "title": "Nástroj pro psaní",
+        "description": "Vyberte, který linuxový nástroj pro psaní použít pro metodu přímého vložení. Auto automaticky zjistí a použije nejlepší dostupný nástroj pro váš systém.",
+        "options": {
+          "auto": "Auto (Doporučeno)"
+        }
+      },
+      "clipboardHandling": {
+        "title": "Práce se schránkou",
+        "description": "'Neměnit schránku' zachová po přepisu aktuální obsah schránky. 'Kopírovat do schránky' ponechá po vložení výsledek přepisu ve schránce.",
+        "options": {
+          "dontModify": "Neměnit schránku",
+          "copyToClipboard": "Kopírovat do schránky"
+        }
+      },
+      "autoSubmit": {
+        "title": "Automatické odeslání",
+        "description": "Automaticky odešle vybranou kombinaci kláves po vložení textu. Cmd+Enter platí pro macOS, zatímco Windows/Linux používají Super+Enter.",
+        "options": {
+          "off": "Vypnuto",
+          "enter": "Enter",
+          "cmdEnter": "Cmd+Enter",
+          "superEnter": "Super+Enter",
+          "ctrlEnter": "Ctrl+Enter"
+        }
+      },
+      "translateToEnglish": {
+        "label": "Překládat do angličtiny",
+        "description": "Během přepisu automaticky překládat řeč z jiných jazyků do angličtiny.",
+        "descriptionUnsupported": "Překlad není podporován modelem {{model}}."
+      },
+      "modelUnload": {
+        "title": "Uvolnění modelu",
+        "description": "Automaticky uvolnit paměť GPU/CPU, když model nebyl použit po zadanou dobu",
+        "options": {
+          "never": "Nikdy",
+          "immediately": "Okamžitě",
+          "min2": "Po 2 minutách",
+          "min5": "Po 5 minutách",
+          "min10": "Po 10 minutách",
+          "min15": "Po 15 minutách",
+          "hour1": "Po 1 hodině",
+          "sec15": "Po 15 sekundách (Debug)"
+        }
+      },
+      "customWords": {
+        "title": "Vlastní slova",
+        "description": "Přidejte slova, která jsou při přepisu často špatně rozpoznána nebo napsána. Systém automaticky opraví podobně znějící slova podle vašeho seznamu.",
+        "placeholder": "Přidat slovo",
+        "add": "Přidat",
+        "remove": "Odebrat {{word}}",
+        "duplicate": "\"{{word}}\" již existuje"
+      },
+      "autoPunctuate": {
+        "label": "Automatická interpunkce",
+        "description": "Automaticky vkládá čárky a koncovou interpunkci podle struktury věty (podpora RU/EN)."
+      },
+      "autoCapitalize": {
+        "label": "Automatická velká písmena",
+        "description": "Automaticky píše první písmeno vět velkým písmenem."
+      },
+      "subtitles": {
+        "enable": {
+          "label": "Živé titulky",
+          "description": "Zobrazovat přepsaný text v reálném čase pod nahrávací koulí."
+        },
+        "fontSize": {
+          "label": "Velikost titulků",
+          "description": "Velikost textu titulků na obrazovce.",
+          "options": {
+            "small": "Malá",
+            "medium": "Střední",
+            "large": "Velká"
+          }
+        },
+        "maxChars": {
+          "label": "Délka titulků",
+          "description": "Maximální počet znaků ponechaných na obrazovce."
+        },
+        "refreshMs": {
+          "label": "Interval obnovení",
+          "description": "Jak často se živé titulky aktualizují, když mluvíte."
+        }
+      },
+      "commandMode": {
+        "label": "Režim příkazů",
+        "description": "Začněte diktování pokynem („přelož do angličtiny\", „zkrať\"), abyste text přeměnili, nebo zakončete slovy „stiskni enter\" pro odeslání. Přeměňovací příkazy vyžadují poskytovatele dodatečného zpracování."
+      },
+      "selfCorrection": {
+        "label": "Samoopravy",
+        "description": "Když se opravíte („ve 2, ne, ve 3\"), zůstane jen opravená verze."
+      },
+      "spokenLists": {
+        "label": "Mluvené seznamy",
+        "description": "Převede diktované výčty („zaprvé… zadruhé… zatřetí…\") na číslovaný seznam."
+      },
+      "devDictionary": {
+        "label": "Vývojářský slovník",
+        "description": "Směruje přepis ke správnému pravopisu běžných vývojářských nástrojů a žargonu (GitHub, Vercel, TypeScript…)."
+      },
+      "snippets": {
+        "title": "Úryvky",
+        "description": "Mluvené spouštěcí fráze, které se rozvinou do připraveného textu (podpisy, odkazy).",
+        "triggerPlaceholder": "Spouštěcí fráze",
+        "textPlaceholder": "Rozvine se na…",
+        "add": "Přidat",
+        "duplicate": "Úryvek „{{trigger}}\" už existuje",
+        "remove": "Odebrat úryvek {{trigger}}"
+      },
+      "shellSkin": {
+        "title": "Rozhraní sady",
+        "description": "Vyberte, jak jsou uspořádány moduly zvukové sady: „Rail“ je úzký boční panel, „Home“ je přehled studia s kartami modulů a „Deck“ je rozvržení ve stylu DAW s panely modulů nahoře a trvalým transportním pruhem.",
+        "options": {
+          "rail": "Rail",
+          "home": "Domů",
+          "deck": "Deck"
+        }
+      }
+    },
+    "postProcessing": {
+      "title": "Následné zpracování",
+      "hotkey": {
+        "title": "Klávesová zkratka"
+      },
+      "api": {
+        "title": "API (kompatibilní s OpenAI)",
+        "provider": {
+          "title": "Poskytovatel",
+          "description": "Vyberte poskytovatele kompatibilního s OpenAI."
+        },
+        "appleIntelligence": {
+          "title": "Apple Intelligence",
+          "description": "Běží plně na zařízení. Není potřeba API klíč ani síťové připojení.",
+          "requirements": "Vyžaduje Mac s Apple Silicon a macOS Tahoe (26.0) nebo novější. Apple Intelligence musí být povoleno v Nastavení systému.",
+          "unavailable": "Apple Intelligence není na tomto zařízení k dispozici. Vyžaduje Mac s Apple Silicon a macOS Tahoe (26.0) nebo novější a povolené Apple Intelligence v Nastavení systému."
+        },
+        "baseUrl": {
+          "title": "Základní URL",
+          "description": "Základní URL API pro vybraného poskytovatele. Upravitelné je pouze u vlastního poskytovatele.",
+          "placeholder": "https://api.openai.com/v1"
+        },
+        "apiKey": {
+          "title": "API klíč",
+          "description": "API klíč pro vybraného poskytovatele.",
+          "placeholder": "sk-..."
+        },
+        "model": {
+          "title": "Model",
+          "descriptionApple": "Zadejte volitelný číselný limit tokenů nebo ponechte výchozí předvolbu na zařízení.",
+          "descriptionCustom": "Zadejte identifikátor modelu očekávaný vaším vlastním endpointem.",
+          "descriptionDefault": "Vyberte model dostupný u vybraného poskytovatele.",
+          "placeholderApple": "Apple Intelligence",
+          "placeholderWithOptions": "Vyhledejte nebo vyberte model",
+          "placeholderNoOptions": "Zadejte název modelu",
+          "refreshModels": "Obnovit modely"
+        }
+      },
+      "prompts": {
+        "title": "Prompt",
+        "selectedPrompt": {
+          "title": "Vybraný prompt",
+          "description": "Vyberte šablonu pro zpřesnění přepisu nebo vytvořte novou. V textu promptu použijte ${output} pro vložení zachyceného přepisu."
+        },
+        "noPrompts": "Nejsou k dispozici žádné prompty",
+        "selectPrompt": "Vyberte prompt",
+        "createNew": "Vytvořit nový prompt",
+        "promptLabel": "Název promptu",
+        "promptLabelPlaceholder": "Zadejte název promptu",
+        "promptInstructions": "Instrukce promptu",
+        "promptInstructionsPlaceholder": "Napište instrukce, které se mají spustit po přepisu. Příklad: Zlepšete gramatiku a srozumitelnost následujícího textu: ${output}",
+        "promptTip": "Tip: Použijte <code>${output}</code> pro vložení přepsaného textu do promptu.",
+        "updatePrompt": "Aktualizovat prompt",
+        "deletePrompt": "Smazat prompt",
+        "createPrompt": "Vytvořit prompt",
+        "cancel": "Zrušit",
+        "selectToEdit": "Vyberte výše prompt, abyste zobrazili a upravili jeho podrobnosti.",
+        "createFirst": "Klikněte nahoře na 'Vytvořit nový prompt' a vytvořte svůj první prompt pro následné zpracování."
+      }
+    },
+    "history": {
+      "title": "Historie",
+      "openFolder": "Otevřít složku nahrávek",
+      "loading": "Načítám historii...",
+      "empty": "Zatím žádné přepisy. Začněte nahrávat a vytvořte si historii!",
+      "copyToClipboard": "Kopírovat přepis do schránky",
+      "save": "Uložit přepis",
+      "unsave": "Odebrat z uložených",
+      "delete": "Smazat záznam",
+      "deleteError": "Nepodařilo se smazat záznam. Zkuste to prosím znovu.",
+      "retranscribe": "Přepsat znovu",
+      "retranscribeError": "Opětovný přepis se nezdařil. Zkuste to prosím znovu.",
+      "transcribing": "Přepisuji...",
+      "transcriptionFailed": "Přepis selhal. Můžete zkusit přepis znovu pomocí ikony opakování."
+    },
+    "debug": {
+      "title": "Ladění",
+      "logDirectory": {
+        "title": "Složka protokolů",
+        "description": "Umístění, kde jsou uloženy soubory protokolu"
+      },
+      "logLevel": {
+        "title": "Úroveň logování",
+        "description": "Nastavte úroveň podrobnosti logování"
+      },
+      "updateChecks": {
+        "label": "Kontrolovat aktualizace",
+        "description": "Automaticky kontrolovat nové verze Echo"
+      },
+      "soundTheme": {
+        "label": "Zvukový motiv",
+        "description": "Vyberte zvukový motiv pro odezvu při startu a ukončení nahrávání"
+      },
+      "wordCorrectionThreshold": {
+        "title": "Práh korekce slov",
+        "description": "Citlivost pro opravy vlastních slov"
+      },
+      "historyLimit": {
+        "title": "Limit historie",
+        "description": "Maximální počet záznamů historie k uchování",
+        "entries": "záznamů"
+      },
+      "recordingRetention": {
+        "title": "Automatické mazání nahrávek",
+        "description": "Automaticky mazat staré nahrávky pro úsporu místa",
+        "never": "Nikdy",
+        "preserveLimit": "Ponechat posledních {{count}}",
+        "days3": "Po 3 dnech",
+        "weeks2": "Po 2 týdnech",
+        "months3": "Po 3 měsících",
+        "placeholder": "Vyberte dobu uchování..."
+      },
+      "alwaysOnMicrophone": {
+        "label": "Vždy zapnutý mikrofon",
+        "description": "Udržovat mikrofon aktivní pro rychlejší odezvu"
+      },
+      "clamshellMicrophone": {
+        "title": "Mikrofon při zavřeném víku",
+        "description": "Mikrofon, který se použije při zavřeném víku notebooku"
+      },
+      "postProcessingToggle": {
+        "label": "Následné zpracování",
+        "description": "Povolit AI vylepšení textu po přepisu"
+      },
+      "muteWhileRecording": {
+        "label": "Ztlumit při nahrávání",
+        "description": "Ztlumit systémový zvuk během nahrávání"
+      },
+      "appendTrailingSpace": {
+        "label": "Přidat koncovou mezeru",
+        "description": "Přidat mezeru po vloženém přepisu"
+      },
+      "keyboardImplementation": {
+        "title": "Implementace klávesnice",
+        "description": "Zvolte backend pro klávesové zkratky.",
+        "bindingsReset": "Klávesové zkratky byly nekompatibilní a byly obnoveny na výchozí hodnoty"
+      },
+      "paths": {
+        "appData": "Data aplikace:",
+        "models": "Modely:",
+        "settings": "Nastavení:"
+      },
+      "pasteDelay": {
+        "title": "Zpoždění vložení",
+        "description": "Zpoždění před odesláním klávesy pro vložení (v milisekundách). Zvyšte, pokud se vkládá špatný text."
+      },
+      "recordingBuffer": {
+        "title": "Extra vyrovnávací paměť nahrávání",
+        "description": "Extra čas (v milisekundách) pro pokračování nahrávání po uvolnění klávesy, pro zachycení zbývajícího zvuku. 0 = žádná extra vyrovnávací paměť."
+      }
+    },
+    "about": {
+      "title": "O aplikaci",
+      "version": {
+        "title": "Verze",
+        "description": "Aktuální verze Echo"
+      },
+      "appDataDirectory": {
+        "title": "Adresář dat aplikace",
+        "description": "Umístění, kde Echo ukládá data"
+      },
+      "sourceCode": {
+        "title": "Zdrojový kód",
+        "description": "Zobrazit zdrojový kód a přispět",
+        "button": "Zobrazit na GitHubu"
+      },
+      "acknowledgments": {
+        "title": "Poděkování",
+        "whisper": {
+          "title": "Whisper.cpp",
+          "description": "Vysoce výkonné inferenční zpracování modelu automatického rozpoznávání řeči Whisper od OpenAI",
+          "details": "Echo používá Whisper.cpp pro rychlé lokální zpracování řeči na text. Díky skvělé práci Georgiho Gerganova a přispěvatelů."
+        }
+      },
+      "eliteEdition": "Lokální dvojjazyčné diktování"
+    },
+    "coach": {
+      "wpm": "WPM",
+      "fillers": "Fillers",
+      "pace": {
+        "slow": "slow",
+        "good": "good pace",
+        "fast": "fast"
+      },
+      "aggregate": "This view: avg {{wpm}} WPM · {{rate}}% fillers",
+      "toastEnabled": {
+        "title": "Coach toast",
+        "description": "Show a brief delivery summary after each dictation"
+      },
+      "title": "Coach",
+      "thisWeek": "this week",
+      "avgWpm": "avg WPM",
+      "fillerRate": "fillers",
+      "sessions": "dictations",
+      "vsPrev": "vs last week",
+      "trend": "Trend",
+      "windowDays7": "7d",
+      "windowDays30": "30d",
+      "windowAll": "All",
+      "streak": "Streak",
+      "streakDays": "{{count}}-day streak",
+      "streakBest": "best {{count}}",
+      "empty": "No sessions yet — dictate something to see progress.",
+      "belowAvg": "below your avg",
+      "aboveAvg": "above your avg"
+    },
+    "capture": {
+      "captureSuccess": "Saved to capture folder",
+      "captureError": "Voice capture failed — check the folder",
+      "dirLabel": "Voice capture folder",
+      "dirDescription": "Folder where dictated notes are saved when you start with a capture phrase (empty = off)",
+      "dirPlaceholder": "/path/to/your/notes/inbox",
+      "phrasesLabel": "Capture trigger phrases",
+      "phrasesDescription": "Comma-separated phrases that start a capture (e.g. capture note, save note)",
+      "phrasesPlaceholder": "capture note, save note"
+    },
+    "transcribe": {
+      "tab": "Transcribe",
+      "title": "Transcribe File",
+      "pickFile": "Pick Audio/Video File",
+      "noFile": "No file selected",
+      "timestamps": "Include timestamps",
+      "fmtInline": "Inline [MM:SS]",
+      "fmtJson": "JSON (Word-level)",
+      "fmtKaraoke": "Karaoke VTT",
+      "diarize": "Speaker diarization",
+      "speakersPlaceholder": "Speaker count hint",
+      "run": "Transcribe",
+      "working": "Transcribing...",
+      "copy": "Copy All",
+      "saveAs": "Save As...",
+      "cancel": "Cancel",
+      "cancelled": "Cancelled",
+      "progress": {
+        "decoding": "Decoding audio…",
+        "loadingModel": "Loading model…",
+        "transcribing": "Transcribing…",
+        "diarizing": "Identifying speakers…",
+        "formatting": "Formatting…",
+        "done": "Done"
+      },
+      "saveTo": "Save to…",
+      "savedTo": "Saved to {{path}}",
+      "diarizeCliNote": "Diarization runs on CPU and is slow for long files — and an in-app run can stop if you switch tabs. For reliable speaker-labelled output, use the CLI:\necho --transcribe-file \"FILE\" -o \"OUT.txt\" --diarize --format speaker",
+      "translate": "Přeložit do",
+      "translateNone": "Bez překladu"
+    },
+    "assistant": {
+      "title": "Assistant",
+      "description": "Personal AI assistant that can answer questions and help with tasks.",
+      "enable": {
+        "label": "Enable Assistant",
+        "description": "Toggle assistant mode on or off."
+      },
+      "systemPrompt": {
+        "label": "System Prompt",
+        "description": "The base personality and instructions for the assistant. If empty, uses the default instructions."
+      },
+      "systemPromptPlaceholder": "You are Echo, a concise, friendly voice assistant...",
+      "tryIt": "Try it",
+      "ask": "Ask",
+      "speakReply": "Speak reply"
+    },
+    "tts": {
+      "title": "Voice (Text-to-Speech)",
+      "description": "Echo can speak agent questions and replies aloud.",
+      "speakAnswers": "Speak agent questions aloud",
+      "voice": "Voice",
+      "voiceAuto": "Auto (by language)",
+      "localEngine": "Místní modul",
+      "localEngineSupertonic": "Supertonic (neuronový, 31 jazyků)",
+      "localEnginePiper": "Piper (starší)",
+      "supertonicVoice": "Hlas Supertonic",
+      "kittenVoice": "Hlas Kitten",
+      "downloadVoices": "Stáhnout hlasy Supertonic (~384 MB)",
+      "downloadingVoices": "Stahování… {{percent}}%",
+      "rate": "Speaking rate",
+      "testVoice": "Test voice",
+      "localEngineKitten": "Kitten (English only, compact)"
+    },
+    "tutor": {
+      "enable": {
+        "label": "Language Tutor",
+        "description": "Enable scoring and feedback for pronunciation practice."
+      },
+      "practice": "Practice",
+      "reference": "Reference Phrase",
+      "spoken": "What you said",
+      "score": "Score",
+      "overall": "Overall",
+      "note": "Note",
+      "language": "Language",
+      "record": "Record",
+      "stopRecording": "Stop",
+      "transcribing": "Transcribing…",
+      "spokenHeard": "Heard: “{{spoken}}”",
+      "phonemeUnavailable": "Per-phoneme compare needs the bundled espeak (Windows). Showing word-level match.",
+      "micError": "Couldn't access the microphone.",
+      "youSaid": "you said {{ipa}}"
+    },
+    "karaoke": {
+      "title": "Karaoke",
+      "subtitle": "Importujte skladbu, zpívejte a získejte hodnocení",
+      "custom": "Custom: {{name}}",
+      "import": "Import",
+      "lyricsLabel": "Lyrics (Space separated words for timing sync)",
+      "seconds": "{{val}}s",
+      "speedSlow": "0.75x (Slow)",
+      "speedNormal": "1.0x (Normal)",
+      "speedFast": "1.25x (Fast)",
+      "scoreTitle": "Pronunciation Score",
+      "match": "match",
+      "alignmentBreakdown": "Word Alignment breakdown",
+      "singAlong": "Sing along",
+      "singStop": "Stop singing",
+      "pitchScoreTitle": "Pitch accuracy",
+      "pitchScoreValue": "{{pct}}% on pitch",
+      "micError": "Couldn't access the microphone. Playing the reference only.",
+      "customApprox": "Pitch target for custom audio is approximate (best for solo voice)."
+    },
+    "course": {
+      "subtitle": "Personal mentorship & Echo guidance",
+      "tabCourse": "Course",
+      "tabDiary": "Diary",
+      "lesson": "Lesson {{n}}",
+      "completed": "Done",
+      "backToLessons": "Back to lessons",
+      "exercisesHeading": "Practice exercises:",
+      "backToExercises": "Back to exercises",
+      "instructionLabel": "Exercise instruction",
+      "howTo": "How to do it:",
+      "practiceHeading": "Practice & reporting",
+      "recordTitle": "Record exercise",
+      "recording": "Recording...",
+      "recordHint": "Record a fragment of your practice",
+      "listen": "Listen:",
+      "reportLabel": "Describe your experience (daily report)",
+      "reportPlaceholder": "Describe how it went and any difficulties you faced...",
+      "submitting": "Submitting...",
+      "submit": "Send to Echo mentor",
+      "recommendations": "Echo mentor recommendations",
+      "diaryEmptyTitle": "Diary is empty",
+      "diaryEmptyBody": "Complete any exercise in the Course tab and submit your first report to get Echo's feedback.",
+      "lessonReport": "Lesson {{n}}: {{name}}",
+      "task": "Exercise",
+      "reviewed": "Reviewed",
+      "myReport": "My report:",
+      "analysis": "Echo mentor analysis:",
+      "toastRecStart": "Recording started. Practise now!",
+      "toastMicFail": "Failed to access microphone.",
+      "toastRecStop": "Recording stopped.",
+      "toastFillReport": "Please fill in your report first.",
+      "toastLessonDone": "Congratulations! You completed: {{title}}",
+      "toastSubmitted": "Report submitted and analyzed by your mentor.",
+      "toastCoachFail": "Failed to query coach. Check your LLM settings."
+    },
+    "handpan": {
+      "subtitle": "Multi-Scale Hang Drum",
+      "selectScale": "Select scale",
+      "ringTime": "Ring Time (Sustain)",
+      "hardness": "Strike Hardness",
+      "reverb": "Reverb Space",
+      "help": "Press keyboard keys 1 to 9 to pluck the corresponding notes, or click/tap directly on the drum fields.",
+      "keyLabel": "Key {{k}}"
+    },
+    "audio": {
+      "title": "Audio",
+      "meter": {
+        "title": "Input Level",
+        "clip": "Clip",
+        "noDevice": "No input device — select a microphone to see levels.",
+        "idle": "Waiting for input…"
+      },
+      "gain": {
+        "title": "Input Gain",
+        "description": "Boost or cut the microphone signal before it is metered and dictated (0 dB = no change)."
+      },
+      "monitor": {
+        "title": "Monitor input",
+        "description": "Hear your microphone live in headphones to tune gain and mic position. Use headphones — monitoring through speakers can cause feedback.",
+        "device": "Monitor output",
+        "deviceDescription": "Where you hear yourself. Route to headphones to avoid feedback.",
+        "volume": "Monitor volume",
+        "volumeDescription": "How loud you hear yourself. Does not change the captured or dictated audio.",
+        "feedbackWarning": "Monitoring off: feedback detected.",
+        "deviceError": "Monitoring stopped: audio output unavailable.",
+        "inputLost": "Monitoring stopped: input device lost."
+      },
+      "spectrum": {
+        "title": "Spectrum",
+        "peakHold": "Hold",
+        "freeze": "Freeze",
+        "idle": "Waiting for input…"
+      },
+      "deviceHealth": {
+        "title": "Zařízení",
+        "noDevice": "Není vybráno žádné vstupní zařízení",
+        "noFacts": "Datový proud není otevřen",
+        "noSignal": "Žádný signál",
+        "reconnect": "Znovu připojit",
+        "reconnectFailed": "Vstupní zařízení se nepodařilo znovu otevřít",
+        "status": {
+          "ok": "Signál je přítomen",
+          "starting": "Waiting for the first frame…",
+          "silent": "Mikrofon mlčí — zkontrolujte, zda není ztlumený",
+          "stalled": "Zařízení přestalo přenášet zvuk",
+          "unavailable": "Zařízení není k dispozici",
+          "unknown": "Kontroluje se…"
+        }
+      }
+    },
+    "practice": {
+      "title": "Daily Practice",
+      "day": "Day {{day}}",
+      "streak": "streak: {{count}}",
+      "tab": {
+        "session": "Session",
+        "beforeAfter": "Before / After"
+      },
+      "record": "Record",
+      "stop": "Stop",
+      "done": "Done",
+      "oneMore": "One more",
+      "sessionDone": "Today's session complete!",
+      "sessionDoneHint": "Streak: {{count}} day(s). Come back tomorrow.",
+      "courseDone": "Course complete!",
+      "courseDoneHint": "Pick another course to keep practicing.",
+      "beforeAfterTitle": "Before / After",
+      "beforeAfterHint": "Record a 60-second free reading — the same check every time. Your first take is Point A; later takes show the progress you can hear.",
+      "recordBaseline": "Record Point A",
+      "recordCheck": "Record a new check",
+      "baseline": "Point A",
+      "latest": "Now",
+      "latestPending": "Now — not yet",
+      "latestHint": "Record a second take after a few sessions to compare.",
+      "noTakes": "No takes yet — record your Point A to start.",
+      "allTakes": "{{count}} takes total"
+    },
+    "lingua": {
+      "wizardTitle": "Linguistic profile",
+      "pickLanguage": "Which language are you entering?",
+      "multiHint": "multiple answers welcome",
+      "back": "Back",
+      "next": "Next",
+      "finish": "Begin",
+      "newSession": "New session",
+      "redoProfile": "Redo profile",
+      "emptyHint": "Say hello — the tutor will open the first cycle from your profile.",
+      "thinking": "the field is tuning…",
+      "inputPlaceholder": "Write to the tutor…"
+    },
+    "prompter": {
+      "title": "Prompter",
+      "subtitle": "Local speech-following teleprompter",
+      "scriptLabel": "Script",
+      "scriptPlaceholder": "Paste Markdown table (| id | t | text | broll | dur |) or lines.json here...",
+      "uploadFile": "Upload file",
+      "openStage": "Open Stage",
+      "linesCount": "Loaded {{count}} lines",
+      "parseError": "Script error: {{error}}",
+      "emptyHint": "Paste or upload a script to begin",
+      "settingsTitle": "Prompter Settings",
+      "mode": "Mode",
+      "modeVoice": "Voice (STT)",
+      "modeAuto": "Auto (Paced)",
+      "modeManual": "Manual",
+      "fontSize": "Font size",
+      "columnWidth": "Column width",
+      "maxWords": "Words per line",
+      "tempo": "Tempo",
+      "leadTime": "Countdown (lead)",
+      "gapTime": "Pause between lines (gap)",
+      "anchors": "Word anchors",
+      "mirror": "Mirror mode",
+      "paused": "Paused",
+      "playing": "Active",
+      "listening": "Listening...",
+      "waitingModel": "Waiting for model...",
+      "exit": "Exit",
+      "prev": "Previous",
+      "play": "Start",
+      "pause": "Pause",
+      "next": "Next",
+      "restart": "Restart",
+      "slower": "Slower",
+      "faster": "Faster",
+      "hotkeyHint": "Space: play/pause · Arrows/JK: line · R: restart · +/-: font · [/]: tempo · M: mirror · C: col · B: anchor · V/A: mode · Esc: exit",
+      "unitPx": "{{value}} px",
+      "unitCh": "{{value}} ch",
+      "unitTempo": "{{value}}x",
+      "unitSec": "{{value}} s"
+    }
+  },
+  "footer": {
+    "downloadingModel": "Stahuji {{model}}...",
+    "checkingUpdates": "Kontroluji aktualizace...",
+    "updateAvailable": "Dostupná aktualizace: {{version}}",
+    "updateAvailableShort": "Dostupná aktualizace",
+    "upToDate": "Vše aktuální",
+    "downloadUpdate": "Stáhnout aktualizaci",
+    "restart": "Restartovat",
+    "updateCheckingDisabled": "Kontrola aktualizací vypnuta",
+    "downloading": "Stahování... {{progress}}%",
+    "installing": "Instalace...",
+    "preparing": "Příprava...",
+    "checkForUpdates": "Zkontrolovat aktualizace",
+    "portableUpdateTitle": "Manual update required",
+    "portableUpdateMessage": "Portable installs cannot be updated automatically. To update: download the latest NSIS installer from GitHub Releases, install it to the same folder, then copy your Data/ folder (settings, models, recordings) from the old version to the new one.",
+    "portableUpdateButton": "Open GitHub Releases"
+  },
+  "common": {
+    "loading": "Načítání...",
+    "save": "Uložit",
+    "cancel": "Zrušit",
+    "reset": "Obnovit",
+    "add": "Přidat",
+    "remove": "Odebrat",
+    "delete": "Smazat",
+    "edit": "Upravit",
+    "create": "Vytvořit",
+    "update": "Aktualizovat",
+    "close": "Zavřít",
+    "open": "Otevřít",
+    "default": "Výchozí",
+    "enabled": "Zapnuto",
+    "disabled": "Vypnuto",
+    "on": "Zapnuto",
+    "off": "Vypnuto",
+    "yes": "Ano",
+    "no": "Ne",
+    "noOptionsFound": "Nenalezeny žádné možnosti"
+  },
+  "accessibility": {
+    "permissionsRequired": "Vyžadována oprávnění usnadnění přístupu",
+    "permissionsDescription": "Echo potřebuje oprávnění usnadnění přístupu, aby mohlo psát přepsaný text.",
+    "openSettings": "Otevřít Nastavení systému",
+    "dismiss": "Zavřít"
+  },
+  "errors": {
+    "loadDirectory": "Chyba při načítání adresáře: {{error}}",
+    "micPermissionDeniedTitle": "Přístup k mikrofonu byl odepřen",
+    "micPermissionDenied": {
+      "generic": "Přístup k mikrofonu byl odepřen operačním systémem. Povolte prosím přístup k mikrofonu v nastavení systému.",
+      "windows": "Povolte přístup k mikrofonu v Nastavení → Soukromí a zabezpečení → Mikrofon (včetně přístupu desktopových aplikací).",
+      "macos": "Povolte přístup k mikrofonu v Nastavení systému → Soukromí a zabezpečení → Mikrofon.",
+      "linux": "Povolte přístup k mikrofonu v nastavení zvuku nebo soukromí vašeho systému."
+    },
+    "noInputDeviceTitle": "Mikrofon nebyl nalezen",
+    "noInputDevice": "Nebylo detekováno žádné zvukové vstupní zařízení. Připojte mikrofon nebo sluchátka a zkuste to znovu.",
+    "recordingFailed": "Nepodařilo se spustit nahrávání: {{error}}",
+    "modelLoadFailed": "Nepodařilo se načíst model: {{model}}",
+    "modelLoadFailedUnknown": "neznámý model",
+    "pasteFailedTitle": "Vložení textu se nezdařilo",
+    "pasteFailed": "Text nebylo možné vložit do aktivní aplikace.",
+    "renderingSettingsTitle": "Chyba při vykreslování nastavení",
+    "renderingSettingsDescription": "Komponenta pro sekci „{{section}}“ chybí."
+  },
+  "appLanguage": {
+    "title": "Jazyk aplikace",
+    "description": "Změňte jazyk rozhraní Echo"
+  },
+  "overlay": {
+    "transcribing": "Přepisuji...",
+    "processing": "Zpracovávám...",
+    "cancel": "Zrušit nahrávání",
+    "preparing": "Příprava…",
+    "movingToWindow": "přenáším do aktivního okna",
+    "loadingModel": "načítání modelu…",
+    "localBadge": "lokálně"
+  },
+  "meetingCopilot": {
+    "launch": "Meeting",
+    "recording": "REC",
+    "idle": "Idle",
+    "both": "me + others",
+    "micOnly": "mic only",
+    "stop": "Stop",
+    "close": "Close",
+    "me": "me",
+    "others": "others",
+    "waiting": "Listening…",
+    "error": "Couldn't start capture. Check your microphone and try again.",
+    "consentTitle": "This records all participants",
+    "consentBody": "You are responsible for obtaining consent from everyone in the meeting before recording.",
+    "consentCancel": "Cancel",
+    "consentAccept": "I will",
+    "save": {
+      "save": "Save",
+      "saving": "Saving…",
+      "savedTo": "Saved to {{path}}"
+    },
+    "analysis": {
+      "business": "Business",
+      "session": "Session",
+      "analyze": "Analyze",
+      "analyzing": "Analyzing…",
+      "copy": "Copy",
+      "copied": "Copied",
+      "retry": "Retry",
+      "destination": "Sends transcript to {{label}}",
+      "sessionWarning": "This Session analysis will be sent to a non-local LLM.",
+      "summary": "Summary",
+      "keyPoints": "Key points",
+      "actionItems": "Action items",
+      "openQuestions": "Open questions",
+      "subjective": "Subjective",
+      "objective": "Objective",
+      "assessment": "Assessment",
+      "plan": "Plan"
+    },
+    "council": {
+      "consult": "Consult council",
+      "consulting": "Consulting…",
+      "synthesis": "Synthesis",
+      "convergences": "Convergences",
+      "divergences": "Divergences",
+      "target": "Council via {{url}}",
+      "warning": "The council endpoint is not local — session content will leave this machine."
+    },
+    "doc": {
+      "notesLabel": "Notes",
+      "notesGroup": "Notes",
+      "actionsGroup": "Actions",
+      "councilGroup": "Council",
+      "transcript": "Transcript",
+      "done": "Ended",
+      "emptyHint": "Analyze the transcript to generate notes and actions."
+    }
+  },
+  "agentPanel": {
+    "from": "Question from {{source}}",
+    "typeOrDictate": "Type — or answer by voice with your dictation hotkey",
+    "yes": "Yes",
+    "no": "No",
+    "dismiss": "Dismiss",
+    "timeLeft": "{{count}}s"
+  },
+  "shell": {
+    "modules": {
+      "dictate": "Diktování",
+      "assistant": "Asistent",
+      "vocal": "Vokál",
+      "language": "Jazyk",
+      "clone": "Klonování",
+      "studio": "Studio"
+    },
+    "rail": {
+      "navLabel": "Moduly sady",
+      "settings": "Nastavení",
+      "backToSuite": "Zpět na sadu"
+    },
+    "audioBar": {
+      "defaultDevice": "Výchozí mikrofon",
+      "noModel": "Není vybrán žádný model",
+      "model": "STT",
+      "hotkey": "Klávesová zkratka",
+      "loadingModel": "Načítání modelu…",
+      "localOnly": "Vše v zařízení · 0 bajtů ven"
+    },
+    "placeholder": {
+      "comingSoon": "Již brzy"
+    },
+    "home": {
+      "greetingLead": "Studio",
+      "greetingEmphasis": "otevřeno",
+      "paletteHint": "Napište nebo řekněte příkaz — „začít diktování“, „otevřít historii“…",
+      "kbdHint": "Ctrl+K",
+      "breadcrumbHome": "Domů do studia",
+      "soonTag": "Již brzy",
+      "cardSubtitle": {
+        "dictate": "Diktujte kdekoli, v jakékoli aplikaci",
+        "assistant": "Zeptejte se, shrňte, sumarizujte",
+        "vocal": "Zahřejte a trénujte svůj hlas",
+        "language": "Trénujte výslovnost a přízvuk",
+        "clone": "Váš hlas, klonovaný pro namlouvání",
+        "studio": "Zvukový a hudební engineering"
+      }
+    },
+    "palette": {
+      "placeholder": "Hledat příkazy…",
+      "empty": "Žádné odpovídající příkazy",
+      "goToModule": "Přejít na {{module}}",
+      "switchShell": "Přepnout na rozhraní {{shell}}",
+      "startDictation": "Začít diktování",
+      "history": "Historie",
+      "settings": "Nastavení",
+      "escHint": "Esc"
+    },
+    "deck": {
+      "transportLabel": "Transport",
+      "transport": {
+        "recIdleAria": "Zahájit diktování (globální zkratka: {{hotkey}})",
+        "recRecordingAria": "Probíhá nahrávání — zastavte globální zkratkou",
+        "recProcessingAria": "Zpracování",
+        "timecodeLabel": "Čas relace",
+        "inLabel": "IN",
+        "outLabel": "OUT",
+        "monitor": "Monitor"
+      }
+    }
+  },
+  "micTranscribe": {
+    "start": "Hlasové zadávání",
+    "stop": "Zastavit nahrávání",
+    "listening": "Poslouchám… až skončíte, stiskněte stop",
+    "transcribing": "Přepisuji…",
+    "errors": {
+      "mic": "Nelze získat přístup k mikrofonu.",
+      "appDir": "Složka aplikace pro nahrávku nebyla nalezena: {{detail}}",
+      "write": "Nahrávku se nepodařilo uložit: {{detail}}",
+      "transcribe": "Rozpoznávání řeči selhalo: {{detail}}"
+    }
+  }
+}

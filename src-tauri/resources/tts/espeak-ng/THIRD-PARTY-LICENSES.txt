@@ -1,0 +1,28 @@
+Third-party component: eSpeak NG 1.52.0
+=======================================
+
+Files in this directory:
+
+  espeak-ng.exe, libespeak-ng.dll   command-line phonemizer (Windows x64)
+  espeak-ng-data/                   phoneme tables, voices, English and Russian dictionaries
+
+They come from the official Windows installer of the 1.52.0 release. The two
+binaries are unchanged. The dictionaries of other languages were left out, and
+text files use LF line endings; nothing else differs.
+
+License
+-------
+eSpeak NG is licensed under the GNU General Public License, version 3 or later
+(GPL-3.0-or-later). The full text is in COPYING next to this file. Parts of
+eSpeak NG carry other licenses: COPYING.APACHE, COPYING.BSD2, COPYING.UCD.
+
+Source code
+-----------
+  https://github.com/espeak-ng/espeak-ng/tree/1.52.0
+  https://github.com/espeak-ng/espeak-ng/archive/refs/tags/1.52.0.tar.gz
+
+Relationship to Echo
+--------------------
+Echo does not link libespeak-ng. It starts espeak-ng.exe as a separate process.
+Echo itself is under the MIT License (see LICENSE in the repository root); the
+GPL terms above cover only the eSpeak NG files in this directory.

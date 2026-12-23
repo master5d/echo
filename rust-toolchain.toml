@@ -1,0 +1,6 @@
+# Pinned. With cargo 1.100 the build script of ort-sys 2.0.0-rc.12 puts DirectML.dll in the wrong folder:
+# the build fails, or passes without the library next to the executable.
+# Remove the pin together with an update of `ort` to 2.0.0-rc.14 or later.
+[toolchain]
+channel = "1.99.1"
+components = ["rustfmt", "clippy"]

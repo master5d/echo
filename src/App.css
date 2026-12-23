@@ -1,0 +1,165 @@
+@import "tailwindcss";
+
+@theme {
+  /* Warm Studio — umber/amber-on-near-black identity. Replaces "Deep
+     teal-ink" (killed: the slate/indigo generic-scale remap trick). Values
+     are defined here and nowhere else. Semantic names only:
+     no more redefining Tailwind's built-in slate/indigo/zinc scales. */
+
+  --color-ground: oklch(13.5% 0.014 74); /* app chrome / deepest background */
+  --color-surface: oklch(17.5% 0.02 74); /* panels, cards, inputs */
+  --color-surface-raised: oklch(
+    21% 0.026 74
+  ); /* raised/hover surfaces, popovers */
+  --color-edge: oklch(
+    78% 0.16 68 / 0.11
+  ); /* hairline borders/dividers (warm, translucent) */
+
+  --color-primary: oklch(94.5% 0.015 82); /* primary text on dark surfaces */
+  --color-secondary: oklch(
+    67% 0.028 76
+  ); /* secondary/dim text, captions, placeholders */
+
+  --color-accent: oklch(
+    78% 0.16 68
+  ); /* amber accent — links, active state, primary actions */
+  --color-accent-hot: oklch(
+    70% 0.19 45
+  ); /* hot amber — REC / active-recording state */
+
+  --color-ok: oklch(75% 0.13 145); /* success state */
+  --color-err: oklch(66% 0.19 30); /* error/destructive state */
+  --color-warn: oklch(82% 0.14 92); /* caution — warnings (gold-yellow) */
+  --color-info: oklch(74% 0.1 235); /* informational — the one cool accent */
+  --color-accent-glow: oklch(
+    78% 0.16 68 / 0.8
+  ); /* focus/active glow (Karaoke/Handpan) */
+  --color-accent-glow-soft: oklch(78% 0.16 68 / 0.4); /* softer glow */
+
+  /* Legacy alias tokens — kept for the ~25 consumer files that still use the old
+     names (Button/Input/Badge/ModelCard/onboarding/etc.). Re-pointed to Warm Studio values
+     only — NOT remapped to teal-ink. New code should use the semantic
+     tokens above (ground/surface/surface-raised/primary/secondary/accent/
+     accent-hot/ok/err/edge) directly instead of these aliases. */
+  --color-text: var(--color-primary);
+  --color-background: var(--color-ground);
+  --color-background-ui: var(--color-surface-raised);
+  --color-logo-primary: var(--color-accent);
+  --color-logo-stroke: var(--color-surface-raised);
+  --color-text-stroke: var(--color-primary);
+  --color-mid-gray: var(--color-secondary);
+
+  /* Typography */
+  --font-display:
+    Georgia, "Times New Roman", serif; /* hero/greeting/module titles only */
+  --font-data:
+    Consolas, monospace; /* timecodes, WPM, %, notes — data readouts */
+
+  /* Motion */
+  --ease-spring: cubic-bezier(
+    0.34,
+    1.56,
+    0.64,
+    1
+  ); /* spatial spring — for shells/later phases */
+}
+
+:root {
+  /* UI text: system humanist stack (no bundled display font). Display/data
+     read via the `font-display`/`font-data` Tailwind utilities above. */
+  font-family:
+    system-ui,
+    -apple-system,
+    "Segoe UI Variable Text",
+    "Segoe UI",
+    sans-serif;
+  font-size: 14px;
+  line-height: 22px;
+  font-weight: 400;
+
+  /* Typography settings */
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  -webkit-text-size-adjust: 100%;
+
+  --scrollbar-thumb: oklch(78% 0.16 68 / 0.32);
+  --scrollbar-thumb-hover: oklch(78% 0.16 68 / 0.55);
+
+  /* Apply colors */
+  color: var(--color-primary);
+  background-color: var(--color-ground);
+}
+
+.container {
+  margin: 0;
+  padding-top: 10vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: center;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    /* Echo is dark-first; keep tokens consistent with the @theme defaults. */
+    --color-primary: oklch(94.5% 0.015 82);
+    --color-ground: oklch(13.5% 0.014 74);
+    --color-accent: oklch(78% 0.16 68);
+  }
+}
+
+/* macOS - tint native overlay scrollbar thumb */
+:root[data-platform="macos"] {
+  scrollbar-color: var(--scrollbar-thumb) transparent;
+}
+
+/* Custom Scrollbar - only on Windows/Linux; macOS uses native overlay scrollbars */
+:root:not([data-platform="macos"]) ::-webkit-scrollbar {
+  width: 14px;
+  height: 14px;
+}
+
+:root:not([data-platform="macos"]) ::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+:root:not([data-platform="macos"]) ::-webkit-scrollbar-thumb {
+  background-color: var(--scrollbar-thumb);
+  border-radius: 20px;
+  border: 3px solid transparent;
+  background-clip: content-box;
+  min-height: 32px;
+}
+
+:root:not([data-platform="macos"]) ::-webkit-scrollbar-thumb:hover {
+  background-color: var(--scrollbar-thumb-hover);
+}
+
+@layer utilities {
+  .text-stroke {
+    -webkit-text-stroke: 2px var(--color-primary);
+  }
+}
+
+.logo-primary {
+  fill: var(--color-accent);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+.logo-stroke {
+  fill: var(--color-surface-raised);
+  stroke: var(--color-surface-raised);
+  stroke-width: 1;
+}

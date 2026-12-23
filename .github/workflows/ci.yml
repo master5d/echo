@@ -1,0 +1,55 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  frontend:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+      - uses: oven-sh/setup-bun@0c5077e51419868618aeaa5fe8019c62421857d6 # v2
+      - run: bun install --frozen-lockfile
+      - run: bun run check:translations
+      - run: bun run check:version
+      - run: bun run lint
+      - run: bunx prettier --check .
+      - run: bun run build
+      - run: bun run test:unit
+      - name: Model manifest checks
+        run: |
+          node scripts/check-models.mjs
+          node --test scripts/fetch-models.test.mjs
+      - run: bunx playwright install --with-deps chromium
+      - run: bun run test:playwright
+
+  # The library crates only: the desktop app itself needs the Vulkan SDK and is not built here.
+  rust:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+      - name: Install system libraries
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y libasound2-dev libssl-dev pkg-config
+      - name: Format
+        working-directory: src-tauri
+        run: cargo fmt -- --check
+      - name: Test
+        working-directory: src-tauri
+        run: cargo test --locked -p echo-config -p echo-text -p echo-audio -p echo-voice -p echo-history-mcp
